@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>11+ Practice Paper Maker</title>
+<title>11+ Practice Paper Maker (v3)</title>
 <meta name="description" content="Free printable 11+ practice papers: Maths, English, Verbal Reasoning and Non-Verbal Reasoning. Works offline.">
 <style>
 *{box-sizing:border-box}
@@ -42,62 +42,60 @@ button.big:active{transform:translateY(3px);box-shadow:0 1px 0 #c8454f}
 #codeShow{font-family:Consolas,monospace;font-weight:700;background:#fff7e0;border:1px dashed #d9a400;border-radius:8px;padding:5px 9px}
 .foot{text-align:center;color:#667;font-size:.8rem;margin-top:22px}
 
-/* ---------- the paper ---------- */
-.sheet{background:#fff;color:#000;font-family:Arial,Helvetica,sans-serif;font-size:11.5pt;line-height:1.35;padding:14mm 14mm 12mm;margin:14px auto;max-width:210mm;box-shadow:0 2px 14px rgba(0,0,0,.18);border-radius:4px}
-.ph{border-bottom:2.5px solid #000;padding-bottom:3mm;margin-bottom:5mm}
-.ph h1{font-size:19pt;margin:0 0 1mm}
-.ph .meta{font-size:11pt;display:flex;flex-wrap:wrap;gap:2mm 8mm}
-.ph .meta b{font-weight:700}
-.who{display:flex;gap:8mm;margin-top:4mm;font-size:11.5pt;align-items:flex-end}
+/* ---------- the paper (v3 layout) ---------- */
+.sheet{background:#fff;color:#000;font-family:Arial,Helvetica,sans-serif;font-size:11.5pt;line-height:1.4;padding:14mm 15mm 12mm;margin:14px auto;max-width:210mm;box-shadow:0 2px 14px rgba(0,0,0,.18);border-radius:4px}
+.ph{margin-bottom:3mm}
+.ph h1{font-size:19pt;line-height:1.2;margin:0 0 2mm}
+.tt{margin:0;font-size:12pt}
+.cd{font-size:14pt;margin:5mm 0 2.5mm;padding-bottom:.8mm;border-bottom:2px solid #000;break-after:avoid;page-break-after:avoid}
+.who{display:flex;gap:9mm;font-size:11.5pt;align-items:flex-end;margin:0 0 3mm}
 .who .f{display:flex;align-items:flex-end;gap:2mm;flex:1}.who .f span.ln{flex:1;border-bottom:1.2px solid #000;min-height:6mm;padding:0 2mm;font-weight:700}
-.who .score{white-space:nowrap}
-.code{font-size:9pt;margin-top:2mm;color:#333}
-.sechead{font-size:15pt;margin:6mm 0 2mm;padding:1.5mm 3mm;background:#000;color:#fff;break-after:avoid;page-break-after:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.bh{break-after:avoid;page-break-after:avoid;margin:5mm 0 2.5mm}
-.bh h3{margin:0;font-size:12.5pt;border-bottom:1.5px solid #000;padding-bottom:.8mm}
-.bh p{margin:1.2mm 0 0;font-size:10.5pt}
-.bh .how{font-style:italic;color:#222}
+.instr{margin:3mm 0 1mm;font-size:11pt}
+.code{font-size:8.5pt;margin:1mm 0 0;color:#444}
+.sh{font-size:13.5pt;line-height:1.25;margin:6mm 0 2.5mm;padding-bottom:.8mm;border-bottom:2px solid #000;break-after:avoid;page-break-after:avoid}
+.sn{margin:0 0 2.5mm;font-size:10.5pt;break-after:avoid;page-break-after:avoid}
+.sn.note{font-style:italic;font-weight:700}
+.sn.how{font-style:italic;color:#222}
 .keep{break-inside:avoid;page-break-inside:avoid}
 .passage{border:1.5px solid #000;padding:3mm 4mm;margin:2mm 0 4mm;break-inside:avoid;page-break-inside:avoid}
 .passage h4{margin:0 0 1.5mm;font-size:12.5pt}.passage p{margin:0 0 2mm;font-size:11.5pt;line-height:1.5}.passage p:last-child{margin-bottom:0}
-.q{display:flex;gap:3mm;margin:0 0 4.5mm;break-inside:avoid;page-break-inside:avoid}
-.qn{flex:0 0 8.5mm;height:8.5mm;border:2px solid #000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:10.5pt}
-.qb{flex:1;min-width:0}
-.qt{white-space:pre-wrap;font-size:12pt;padding-top:.8mm}
+.q{margin:0 0 4mm;break-inside:avoid;page-break-inside:avoid}
+.qt{white-space:pre-wrap;font-size:12pt;margin:0;line-height:1.45}
+.qn{font-weight:700;margin-right:1mm}
 .qs{margin:2mm 0}.qs svg{max-width:100%;height:auto}
 .stim{display:inline-block}
-.opts{list-style:none;margin:2mm 0 0;padding:0;display:flex;flex-wrap:wrap;gap:1.5mm 7mm}
+.opts{list-style:none;margin:2mm 0 0 8mm;padding:0;display:flex;flex-wrap:wrap;gap:1.5mm 7mm}
 .opts.stack{flex-direction:column;gap:1.4mm}
 .opts li{font-size:12pt}.opts .ol{display:inline-flex;align-items:center;justify-content:center;width:6.2mm;height:6.2mm;border:1.4px solid #000;border-radius:50%;font-weight:700;font-size:9.5pt;margin-right:1.8mm}
-.svgopts{display:flex;flex-wrap:wrap;gap:2mm 5mm;margin-top:2mm}
+.svgopts{display:flex;flex-wrap:wrap;gap:2mm 5mm;margin:2mm 0 0 8mm}
 .svgopts .so{display:flex;flex-direction:column;align-items:center;gap:.8mm;font-weight:700;font-size:10.5pt}
 .svgopts .so svg{width:20mm;height:20mm}
-.al{display:flex;align-items:flex-end;gap:2mm;margin-top:2.2mm;font-size:11pt}
-.al .lab{font-weight:700}
-.al .abox{display:inline-block;width:15mm;height:9mm;border:1.8px solid #000;border-radius:2mm}
-.al .wl{flex:0 1 95mm;border-bottom:1.3px solid #000;height:7.5mm}
-.al.wide .wl{flex:1 1 auto;max-width:130mm}
-.al .unit{padding-bottom:.6mm}
-.lines .al{margin-top:3.2mm}
-.work{margin-top:2mm;border:1.2px dashed #777;border-radius:2mm;height:18mm;font-size:8pt;color:#666;padding:.7mm 1.6mm}
-.work.big{height:26mm}
+.wk{margin:2.5mm 0 1mm}
+.wk .wl{font-size:11pt}
+.wk .spc{margin-top:1mm;border-left:1.2px solid #bbb;background:repeating-linear-gradient(to bottom,transparent 0,transparent 7.2mm,#e3e3e3 7.2mm,#e3e3e3 7.5mm);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.wk.big .spc{background:none;border:1.2px dashed #aaa;border-radius:2mm}
+.ans{margin:2.2mm 0 0;font-size:12pt;line-height:1.7}
+.ansblock .ans{margin-top:1.2mm}
+.bl{display:inline-block;width:34mm;height:1.05em;border-bottom:1.3px solid #000;vertical-align:baseline;margin:0 1mm}
+.bl.long{width:88mm}.bl.full{width:150mm;max-width:92%}
+.abox{display:inline-block;width:15mm;height:9mm;border:1.8px solid #000;border-radius:2mm;vertical-align:middle}
+.hint{font-size:10.5pt;color:#222}
 .inline-ans{display:none;margin-top:2mm;padding:1.2mm 3mm;border-left:4px solid #1a9c4d;background:#e8f8ee;font-size:10.5pt;color:#0b4d24;font-family:"Segoe UI",Arial,sans-serif}
 body.show-ans .inline-ans{display:block}
 .fr{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .8mm}
 .fr .n{display:block;border-bottom:1.3px solid currentColor;padding:0 .8mm}.fr .d{display:block;padding:0 .8mm}
 .box{display:inline-block;width:7.5mm;height:6.2mm;border:1.6px solid #000;vertical-align:-1.4mm;margin:0 .6mm}
 .endnote{margin-top:6mm;text-align:center;font-size:10.5pt;border-top:1.5px solid #000;padding-top:2mm;break-inside:avoid}
-/* answer sheet */
+.ver{font-size:.55em;font-weight:600;background:#ffffff40;border-radius:8px;padding:2px 8px;vertical-align:middle;margin-left:6px}
+/* parent answer key */
 .keysheet{display:none}
 body.view-key .keysheet{display:block}
-.keysheet h1{font-size:18pt;margin:0 0 1mm}
-.key table{width:100%;border-collapse:collapse;font-size:10.5pt}
-.key th,.key td{border:1px solid #000;padding:1.3mm 2mm;text-align:left;vertical-align:top}
-.key th{background:#ddd;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.key tr{break-inside:avoid;page-break-inside:avoid}
-.key td.n{width:10mm;text-align:center;font-weight:700}.key td.a{width:46mm;font-weight:700}
-.key tr.sec td{background:#000;color:#fff;font-weight:700;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.key tr.blk td{background:#eee;font-style:italic}
+.keysheet h1{font-size:19pt;margin:0 0 1mm}
+.key .sh{margin-top:6mm}
+.kl{margin:0;padding:0 0 0 5mm;list-style:disc}
+.kl li{margin:0 0 1.6mm;font-size:11pt;line-height:1.4;break-inside:avoid;page-break-inside:avoid}
+.kl .why{color:#222}
+.ksec{break-inside:auto}
 .tot{margin-top:4mm;font-size:11pt}
 .empty{text-align:center;color:#667;padding:30px 10px}
 
@@ -112,8 +110,8 @@ body.view-key .keysheet{display:block}
   .keysheet{display:none !important}
   body.print-key #test{display:none !important}
   body.print-key .keysheet{display:block !important}
-  body.print-test .keysheet{display:none !important}
-  .qn{border-width:1.8px}
+  body.print-test.with-key .keysheet{display:block !important;break-before:page;page-break-before:always}
+  body.print-test:not(.with-key) .keysheet{display:none !important}
 }
 
 /* ---------- parents area (v2) ---------- */
@@ -163,7 +161,7 @@ body.view-key .keysheet{display:block}
   <header class="top no-print">
     <div class="logo">&#9998;</div>
     <div>
-      <h1>11+ Practice Paper Maker</h1>
+      <h1>11+ Practice Paper Maker <span class="ver">Version 3</span></h1>
       <p>Pick a subject, a level and how many questions &mdash; then print a fresh test to write on!</p>
     </div>
   </header>
@@ -194,6 +192,7 @@ body.view-key .keysheet{display:block}
           <button type="button" data-v="10" role="radio"><b>10</b><small>quick go</small></button>
           <button type="button" data-v="20" role="radio"><b>20</b><small>short test</small></button>
           <button type="button" data-v="30" role="radio"><b>30</b><small>half paper</small></button>
+          <button type="button" data-v="35" role="radio"><b>35</b><small>practice paper</small></button>
           <button type="button" data-v="50" role="radio"><b>50</b><small>full paper</small></button>
         </div>
       </div>
@@ -205,8 +204,8 @@ body.view-key .keysheet{display:block}
         <label>Date <input type="date" id="fDate"></label>
         <label>Time limit
           <select id="fTime">
-            <option value="0">No time limit</option>
             <option value="auto">Suggested time</option>
+            <option value="0">No time limit</option>
             <option value="10">10 minutes</option><option value="15">15 minutes</option><option value="20">20 minutes</option>
             <option value="25">25 minutes</option><option value="30">30 minutes</option><option value="40">40 minutes</option>
             <option value="45">45 minutes</option><option value="50">50 minutes</option><option value="60">60 minutes</option><option value="75">75 minutes</option>
@@ -241,6 +240,9 @@ body.view-key .keysheet{display:block}
       <h3>Repeated questions</h3>
       <label class="chk big-chk"><input type="checkbox" id="chkIncludeUsed"> Include already-used questions</label>
       <p class="hint">Off (the default): new papers avoid questions that have already been generated in this browser. If a subject or level runs out of new questions, the paper is filled with the questions used longest ago and you will see a note. On: questions may repeat, just like before. Papers remade from a paper code always come out exactly the same.</p>
+      <h3 style="margin-top:16px">Answer key when printing</h3>
+      <label class="chk big-chk"><input type="checkbox" id="chkPrintKey"> Print the parent answer key at the end of the paper</label>
+      <p class="hint">On (the default): <b>Print paper</b> prints the question paper and then, on a new page, the &ldquo;Parent Answer Key &amp; Step-by-Step Solutions&rdquo;. Switch it off before printing for your daughter if you want to keep the answers hidden: <b>Print answer key only</b> always prints just the answers.</p>
       <h4>Questions used so far</h4>
       <div id="usedCounts" class="ucounts"></div>
       <div class="prow"><button type="button" id="btnResetHist" class="b danger">Reset question history</button><span id="histMsg" class="pmsg" role="status"></span></div>
@@ -267,8 +269,9 @@ body.view-key .keysheet{display:block}
 
   <section class="bar no-print" id="toolbar" hidden>
     <div class="bar-l">
-      <button type="button" id="btnPrint" class="b prim">&#128424; Print test</button>
-      <button type="button" id="btnPrintKey" class="b">&#128221; Print answer sheet</button>
+      <button type="button" id="btnPrint" class="b prim">&#128424; Print paper</button>
+      <button type="button" id="btnPrintKey" class="b">&#128221; Print answer key only</button>
+      <label class="tog"><input type="checkbox" id="chkPrintKeyBar"> Answer key at the end <small>(parents)</small></label>
       <label class="tog"><input type="checkbox" id="chkShow"> Show answers <small>(parents)</small></label>
       <button type="button" id="btnViewKey" class="b ghost">View answer sheet</button>
     </div>
@@ -277,7 +280,7 @@ body.view-key .keysheet{display:block}
 
 
   <main id="out" aria-live="polite"></main>
-  <footer class="foot no-print">Original practice questions in the style of GL Assessment 11+ papers. Not an official GL paper. Works offline &mdash; nothing is sent anywhere.</footer>
+  <footer class="foot no-print">Version 3 &middot; original practice questions in the style of GL Assessment 11+ papers. Not an official GL paper. Works offline &mdash; nothing is sent anywhere.</footer>
 </div>
 <script id="engine">
 /* ===== core: seeded RNG, helpers, registry, question finishing ===== */
@@ -352,6 +355,12 @@ function reg(subj, id, def){ def.id = id; REG[subj][id] = def; }
 // Convert a raw question from a generator into a finished question
 function finish(R, raw, fmt){
   var q = { type: raw.type, text: raw.t || '', svg: raw.svg || null, explain: raw.e || '', meta: raw.m || null, work: !!raw.work, lines: raw.lines || 1, wide: !!raw.wide, stack: !!raw.stack };
+  if (raw.inline) q.inline = true;
+  if (raw.hint) q.hint = raw.hint;
+  if (raw.fields) q.fields = raw.fields;
+  if (raw.space) q.space = raw.space;
+  if (raw.sp) q.sp = raw.sp;
+  if (raw.note) q.note = raw.note;
   if (raw.opts){ // svg options (NVR)
     var idx = raw.opts.map(function(_, i){ return i; }); R.shuffle(idx);
     q.fmt = 'mc'; q.opts = idx.map(function(i){ return { svg: raw.opts[i] }; });
@@ -461,27 +470,6 @@ reg('maths', 'missing', { title: 'Missing numbers', instr: 'Find the missing num
   else if (op === MUL){ b = R.int(3, L === 1 ? 12 : 15); x = R.int(3, L === 1 ? 12 : 25); c = x * b; if (pos === 0){ txt = '[] ' + MUL + ' ' + b + ' = ' + c; eq = 'X*' + b + '===' + c; } else { txt = b + ' ' + MUL + ' [] = ' + c; eq = b + '*X===' + c; } }
   else { b = R.int(3, 12); var q = R.int(3, L === 2 ? 15 : 30); if (pos === 0){ x = b * q; c = q; txt = '[] ' + DIV + ' ' + b + ' = ' + c; eq = 'X/' + b + '===' + c; } else { x = q; a = b * q; c = b; txt = a + ' ' + DIV + ' [] = ' + c; eq = a + '/X===' + c; } }
   return { t: 'Find the missing number.  ' + txt, a: x, e: 'Use the inverse operation. The missing number is ' + x + ': ' + txt.replace('[]', x) + '.', m: { k: 'miss', eq: eq } };
-} });
-
-reg('maths', 'bidmas', { title: 'Order of operations', instr: 'Work out each answer. Remember: brackets first, then \u00D7 and \u00F7, then + and \u2212.', fmt: 'both', lv: [2, 3], w: 2, gen: function(R, L){
-  var e, a = R.int(2, 20), b = R.int(2, 9), c = R.int(2, 9), d = R.int(2, 9);
-  var forms = L === 2 ? [
-    function(){ return a + ' + ' + b + ' ' + MUL + ' ' + c; },
-    function(){ return a + ' ' + MUL + ' ' + b + ' ' + MIN + ' ' + Math.min(c, a * b - 1); },
-    function(){ return b + ' ' + MUL + ' ' + c + ' ' + MIN + ' ' + Math.min(a, b * c - 1); },
-    function(){ var cc = R.int(2, 6), bb = R.int(2, 8); return (a + 10) + ' ' + MIN + ' ' + (bb * cc) + ' ' + DIV + ' ' + cc; }
-  ] : [
-    function(){ return '(' + a + ' + ' + b + ') ' + MUL + ' ' + c; },
-    function(){ return a + ' ' + MUL + ' (' + (b + c) + ' ' + MIN + ' ' + c + ')'; },
-    function(){ return a + ' + ' + b + ' ' + MUL + ' ' + c + ' ' + MIN + ' ' + d; },
-    function(){ var k = R.int(2, 9), s = R.int(3, 12) * k; return '(' + (s - a) + ' + ' + a + ') ' + DIV + ' ' + k; },
-    function(){ return a + ' ' + MUL + ' ' + b + ' + ' + c + ' ' + MUL + ' ' + d; },
-    function(){ var k = R.int(2, 6); return '48 ' + DIV + ' (' + k * 2 + ' ' + MIN + ' ' + k + ') + ' + a; }
-  ];
-  var tries = 0, v;
-  do { e = R.pick(forms)(); v = ev(e); tries++; } while ((!Number.isInteger(v) || v < 0) && tries < 40);
-  if (!Number.isInteger(v) || v < 0){ e = a + ' + ' + b + ' ' + MUL + ' ' + c; v = ev(e); }
-  return { t: 'Work out  ' + e, a: v, e: 'Brackets first, then \u00D7 and \u00F7, then + and \u2212: ' + e + ' = ' + v + '.', m: { k: 'expr', js: e.replace(/\u00D7/g, '*').replace(/\u00F7/g, '/').replace(/\u2212/g, '-') }, work: true };
 } });
 
 reg('maths', 'place', { title: 'Place value and rounding', instr: 'Answer each question about the number.', fmt: 'both', lv: [1, 2, 3], w: 3, gen: function(R, L){
@@ -1452,6 +1440,492 @@ reg('vr', 'related', { title: 'Related words', instr: 'Choose one word from each
   var A = R.shuffle([ws[0], decoys[0], decoys[1]]), B = R.shuffle([ws[1], decoys[2], decoys[3]]);
   return { t: 'Choose one word from each group.   (' + A.join(', ') + ')   (' + B.join(', ') + ')', a: ws[0] + ' and ' + ws[1], wiOnly: true, e: '\u201C' + ws[0] + '\u201D and \u201C' + ws[1] + '\u201D mean almost the same.', wide: true, m: { k: 'related', A: A, B: B, ans: ws } };
 } });
+
+/* ===== v3 maths: topic sections, write-in answers, step-by-step solutions ===== */
+var TOPICS = [
+  ['numline', 'Number Lines & Temperature', 1],
+  ['arith', 'Arithmetic, BODMAS, Decimals & Rounding', 1.2],
+  ['frac', 'Fractions & Percentages', 1.2],
+  ['factors', 'Factors, Multiples, Squares, Cubes & Divisibility', 1.2],
+  ['venn', 'Venn Diagrams & Number Sequences', 1],
+  ['area2d', '2D Area, Perimeter & Algebraic Word Problems', 1.2],
+  ['solid', '3D Volume & Surface Area', 1],
+  ['inverse', 'Inverse Operations', 1],
+  ['shape', 'Shape, Measures & Time', 0.4],
+  ['data', 'Ratio, Data & Word Problems', 0.4]
+];
+var TOPIC_TITLE = {}, TOPIC_ORDER = {}, TOPIC_W = {};
+TOPICS.forEach(function(t, i){ TOPIC_TITLE[t[0]] = t[1]; TOPIC_ORDER[t[0]] = i; TOPIC_W[t[0]] = t[2]; });
+(function(){
+  var map = { negatives: 'numline', arith: 'arith', missing: 'arith', place: 'arith', decimals: 'arith', frac: 'frac', pct: 'frac', nprop: 'factors', measures: 'shape', time: 'shape', geometry: 'shape', data: 'data', ratio: 'data', problems: 'data', roman: 'data', algebra: 'inverse' };
+  Object.keys(map).forEach(function(id){ if (REG.maths[id]) REG.maths[id].topic = map[id]; });
+  if (REG.maths.decimals) REG.maths.decimals.w = 1;
+  if (REG.maths.nprop) REG.maths.nprop.w = 1.5;
+})();
+
+var PEOPLE = [['Maya','she','her'],['Chloe','she','her'],['Ella','she','her'],['Grace','she','her'],['Isla','she','her'],['Kavya','she','her'],['Priya','she','her'],['Sofia','she','her'],['Zara','she','her'],['Aisha','she','her'],['Rifa','she','her'],['Cara','she','her'],['Amir','he','his'],['Ben','he','his'],['Dev','he','his'],['Femi','he','his'],['Hamza','he','his'],['Jack','he','his'],['Leo','he','his'],['Noah','he','his'],['Ravi','he','his'],['Tom','he','his'],['Ollie','he','his'],['Daniel','he','his']];
+function person(R, not){ var p, g = 0; do { p = R.pick(PEOPLE); } while (not && p[0] === not && g++ < 50); return p; }
+function ordinal(n){ var v = n % 100, s = ['th', 'st', 'nd', 'rd']; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
+function primeFacs(n){ var f = [], p = 2; while (n > 1 && p * p <= n){ while (n % p === 0){ f.push(p); n /= p; } p++; } if (n > 1) f.push(n); return f; }
+function facStr(f){ return f.join(' ' + MUL + ' '); }
+function indexForm(f){ var c = {}, order = []; f.forEach(function(p){ if (!c[p]){ c[p] = 0; order.push(p); } c[p]++; }); return order.map(function(p){ return c[p] > 1 ? p + (c[p] === 2 ? '\u00B2' : c[p] === 3 ? '\u00B3' : '^' + c[p]) : String(p); }).join(' ' + MUL + ' '); }
+function fixedN(x, dp){ var m = Math.pow(10, dp); return (Math.round(x * m) / m).toFixed(dp); }
+function tempS(n){ return (n < 0 ? MIN + Math.abs(n) : n > 0 ? '+' + n : '0') + '\u00B0C'; }
+function pfmt(p){ return p < 100 ? p + 'p' : moneyP(p); }
+function plainFr(s){ return String(s).replace(/\{(\d+)\/(\d+)\}/g, '$1/$2'); }
+function cn(n){ return n >= 1000 ? commas(n) : String(n); }
+function isMult(x, u){ var k = x / u; return Math.abs(k - Math.round(k)) < 1e-9; }
+
+/* ---- step-by-step BODMAS ---- */
+function calcSteps(e){
+  var toks = e.match(/\d+(?:\.\d+)?|[()+\u00D7\u00F7\u2212]/g).map(function(x){ return /\d/.test(x) ? parseFloat(x) : x; });
+  var apply = function(a, op, b){ return op === '+' ? a + b : op === MIN ? a - b : op === MUL ? a * b : a / b; };
+  var show = function(t){ return t.map(function(x){ return typeof x === 'number' ? fmtN(x) : x; }).join(' ').replace(/\( /g, '(').replace(/ \)/g, ')'); };
+  var flat = function(t){
+    t = t.slice(); var i, mid = null, changed = false;
+    for (i = 1; i < t.length;){ if (t[i] === MUL || t[i] === DIV){ t.splice(i - 1, 3, r2(apply(t[i - 1], t[i], t[i + 1]))); changed = true; } else i += 2; }
+    if (changed) mid = t.slice();
+    for (i = 1; i < t.length;) t.splice(i - 1, 3, r2(apply(t[i - 1], t[i], t[i + 1])));
+    return { mid: mid, val: t[0] };
+  };
+  var stages = [], guard = 0;
+  while (toks.indexOf('(') >= 0 && guard++ < 6){
+    var open = toks.lastIndexOf('('), close = toks.indexOf(')', open), res = flat(toks.slice(open + 1, close)).val;
+    toks = toks.slice(0, open).concat([res], toks.slice(close + 1)); stages.push(show(toks));
+  }
+  var f = flat(toks); if (f.mid) stages.push(show(f.mid)); stages.push(fmtN(f.val));
+  var out = [], last = '';
+  stages.forEach(function(s){ if (s !== last) out.push(s); last = s; });
+  return e + ' = ' + out.join(' = ');
+}
+
+/* ---- 1. Number lines & temperature ---- */
+function numLineSvg(sL, eL, n, ia, ib){
+  var x0 = 40, x1 = 560, y = 54, dx = (x1 - x0) / n, s = '', i, x;
+  s += '<line x1="12" y1="' + y + '" x2="588" y2="' + y + '" stroke="#000" stroke-width="2"/>';
+  s += '<polygon points="4,' + y + ' 15,' + (y - 5) + ' 15,' + (y + 5) + '" fill="#000"/><polygon points="596,' + y + ' 585,' + (y - 5) + ' 585,' + (y + 5) + '" fill="#000"/>';
+  for (i = 0; i <= n; i++){ x = x0 + i * dx; var h = (i === 0 || i === n) ? 10 : 6; s += '<line x1="' + x + '" y1="' + (y - h) + '" x2="' + x + '" y2="' + (y + h) + '" stroke="#000" stroke-width="' + (h === 10 ? 2 : 1.4) + '"/>'; }
+  s += '<text x="' + x0 + '" y="' + (y + 30) + '" text-anchor="middle" font-size="14" font-weight="bold">' + sL + '</text><text x="' + x1 + '" y="' + (y + 30) + '" text-anchor="middle" font-size="14" font-weight="bold">' + eL + '</text>';
+  [[ia, 'A'], [ib, 'B']].forEach(function(p){ x = x0 + p[0] * dx; s += '<line x1="' + x + '" y1="20" x2="' + x + '" y2="41" stroke="#000" stroke-width="2"/><polygon points="' + (x - 6) + ',38 ' + (x + 6) + ',38 ' + x + ',48" fill="#000"/><text x="' + x + '" y="15" text-anchor="middle" font-size="15" font-weight="bold">' + p[1] + '</text>'; });
+  return svgWrap(600, 92, s, 'dia nl');
+}
+reg('maths', 'numline', { title: 'Number lines', instr: '', topic: 'numline', fmt: 'wi', lv: [1, 2, 3], w: 3, gen: function(R, L){
+  var n = 10, st, sM;
+  if (L === 1){ st = R.pick([1, 2, 5, 10, 20, 25, 50]); sM = R.int(0, 6) * st * n * 1000; }
+  else if (L === 2){ st = R.pick([0.1, 0.2, 0.5, 0.1, 0.2]); sM = R.int(0, 60) * 1000; }
+  else { st = R.pick([0.01, 0.02, 0.05, 0.25, 0.1]); sM = R.int(10, 500) * 100; }
+  var stM = Math.round(st * 1000), eM = sM + n * stM, ia = R.int(1, 4), ib = R.int(ia + 2, 9), AM = sM + ia * stM, BM = sM + ib * stM;
+  var v = function(m){ return fmtN(m / 1000); };
+  var e = 'Interval = (' + v(eM) + ' ' + MIN + ' ' + v(sM) + ') ' + DIV + ' ' + n + ' = ' + v(stM) + '; A is at tick ' + ia + ' (' + v(sM) + ' + ' + ia + ' ' + MUL + ' ' + v(stM) + ' = ' + v(AM) + '), B is at tick ' + ib + ' (' + v(sM) + ' + ' + ib + ' ' + MUL + ' ' + v(stM) + ' = ' + v(BM) + ')';
+  return { t: 'Look at the number line below. It starts at ' + v(sM) + ' and ends at ' + v(eM) + ', with ' + n + ' equal intervals. Work out the numbers shown by arrows A and B:', svg: numLineSvg(v(sM), v(eM), n, ia, ib), a: 'Arrow A = ' + v(AM) + ', Arrow B = ' + v(BM), fields: [{ l: 'Arrow A = ' }, { l: 'Arrow B = ' }], stack: true, e: e, m: { k: 'numline', s: sM, e: eM, n: n, ia: ia, ib: ib, A: AM, B: BM } };
+} });
+
+reg('maths', 'negs', { title: 'Temperature and negative numbers', instr: '', topic: 'numline', fmt: 'wi', lv: [1, 2, 3], w: 3, gen: function(R, L){
+  if (R.chance(0.6)){
+    var lo, hi;
+    if (L === 1){ lo = -R.int(1, 9); hi = R.int(2, 12); }
+    else if (L === 2){ lo = -R.int(2, 15); hi = R.int(5, 30); }
+    else if (R.chance(0.5)){ lo = -R.int(8, 30); hi = -R.int(1, Math.abs(lo) - 3); }
+    else { lo = -R.int(5, 30); hi = R.int(5, 35); }
+    var d = hi - lo, S = R.int(0, 3), lt = tempS(lo), ht = tempS(hi), t;
+    if (S === 0) t = 'In a town, the winter temperature is ' + lt + ' and the summer temperature is ' + ht + '. What is the difference in temperature between winter and summer?';
+    else if (S === 1) t = 'A freezer is set to ' + lt + '. The kitchen is at ' + ht + '. How many degrees warmer is the kitchen than the freezer?';
+    else if (S === 2) t = 'At night the temperature was ' + lt + '. By midday it was ' + ht + '. By how many degrees did the temperature rise?';
+    else t = 'The temperature in Moscow is ' + lt + ' and in Rome it is ' + ht + '. What is the difference in temperature between the two cities?';
+    var e = hi >= 0 ? Math.abs(lo) + ' + ' + hi + ' = ' + d : Math.abs(lo) + ' ' + MIN + ' ' + Math.abs(hi) + ' = ' + d;
+    return { t: t, a: d, f: function(x){ return fmtN(x) + '\u00B0C'; }, unit: '\u00B0C', work: true, sp: 14, e: (hi >= 0 ? 'Go up from ' + lt.replace('\u00B0C', '') + ' to 0, then up to ' + ht.replace('\u00B0C', '') + ': ' : 'Subtract the distances from zero: ') + e, m: { k: 'tempdiff', lo: lo, hi: hi } };
+  }
+  var cnt = L === 1 ? 4 : 5, lim = L === 1 ? 9 : L === 2 ? 15 : 25, vals = [], tries = 0;
+  do { var seenV = {}; vals = []; while (vals.length < cnt){ var x = R.int(-lim, lim); if (!seenV[x]){ seenV[x] = 1; vals.push(x); } } tries++; }
+  while ((vals.filter(function(x){ return x < 0; }).length < 2 || vals.filter(function(x){ return x > 0; }).length < 1) && tries < 60);
+  var asc = R.chance(0.65), sorted = vals.slice().sort(function(a, b){ return asc ? a - b : b - a; });
+  var ans = sorted.map(tempS).join(', ');
+  return { t: 'Place these temperatures in order, starting with the ' + (asc ? 'coldest' : 'warmest') + ':\n' + vals.map(tempS).join(',   '), a: ans, wide: true, e: 'The further below zero, the colder: ' + (asc ? 'negatives first (the bigger the number after the minus, the colder), then 0, then positives' : 'positives first, then 0, then negatives (the smaller the number after the minus, the warmer)') + '. Order: ' + ans, m: { k: 'order', vals: vals, asc: asc } };
+} });
+
+/* ---- 2. Arithmetic, BODMAS, decimals, rounding, money ---- */
+reg('maths', 'bidmas', { title: 'Order of operations', instr: '', topic: 'arith', fmt: 'wi', lv: [2, 3], w: 3, gen: function(R, L){
+  var e, a = R.int(2, 20), b = R.int(2, 9), c = R.int(2, 9), d = R.int(2, 9);
+  var sample = function(){ var bb = R.int(2, 9), cc = R.int(2, 9), ee = R.int(2, 6), kk = R.int(2, 9); return (bb * cc + R.int(1, 30)) + ' ' + MIN + ' ' + bb + ' ' + MUL + ' ' + cc + ' + (' + ee * kk + ' ' + DIV + ' ' + ee + ')'; };
+  var forms = L === 2 ? [sample, sample,
+    function(){ return a + ' + ' + b + ' ' + MUL + ' ' + c; },
+    function(){ return a + ' ' + MUL + ' ' + b + ' ' + MIN + ' ' + Math.min(c, a * b - 1); },
+    function(){ var cc = R.int(2, 6), bb = R.int(2, 8); return (a + 10) + ' ' + MIN + ' ' + (bb * cc) + ' ' + DIV + ' ' + cc; }
+  ] : [sample,
+    function(){ return '(' + a + ' + ' + b + ') ' + MUL + ' ' + c; },
+    function(){ return a + ' ' + MUL + ' (' + (b + c) + ' ' + MIN + ' ' + c + ')'; },
+    function(){ return a + ' + ' + b + ' ' + MUL + ' ' + c + ' ' + MIN + ' ' + d; },
+    function(){ var k = R.int(2, 9), s = R.int(3, 12) * k; return '(' + (s - a) + ' + ' + a + ') ' + DIV + ' ' + k; },
+    function(){ return a + ' ' + MUL + ' ' + b + ' + ' + c + ' ' + MUL + ' ' + d; },
+    function(){ var k = R.int(2, 6); return '48 ' + DIV + ' (' + k * 2 + ' ' + MIN + ' ' + k + ') + ' + a; },
+    function(){ var k = R.int(2, 7), m = R.int(2, 8); return '(' + (a + 3) + ' + ' + b + ') ' + MUL + ' ' + c + ' ' + MIN + ' ' + (k * m) + ' ' + DIV + ' ' + k; }
+  ];
+  var tries = 0, v;
+  do { e = R.pick(forms)(); v = ev(e); tries++; } while ((!Number.isInteger(v) || v < 0) && tries < 40);
+  if (!Number.isInteger(v) || v < 0){ e = a + ' + ' + b + ' ' + MUL + ' ' + c; v = ev(e); }
+  return { t: 'Calculate using BODMAS:  ' + e + ' =', a: v, inline: true, e: calcSteps(e), m: { k: 'expr', js: e.replace(/\u00D7/g, '*').replace(/\u00F7/g, '/').replace(/\u2212/g, '-') } };
+} });
+
+reg('maths', 'mul10', { title: 'Multiplying and dividing by 10, 100, 1000', instr: '', topic: 'arith', fmt: 'wi', lv: [1, 2, 3], w: 2, gen: function(R, L){
+  var k = R.pick(L === 1 ? [1, 2] : [1, 2, 3]), p = Math.pow(10, k), up = R.chance(0.55), x;
+  if (L === 1) x = up ? R.int(2, 99) : R.int(2, 99) * p;
+  else if (L === 2) x = up ? (R.chance(0.5) ? R.int(101, 999) / 100 : R.int(11, 99) / 10) : (k === 3 ? R.int(11, 999) : R.int(11, 9999) / 10);
+  else { if (!up && k === 3) k = 2, p = 100; x = up ? (R.chance(0.5) ? R.int(1001, 9999) / 1000 : R.int(101, 9999) / 100) : R.int(101, 99999) / 100; }
+  var res = r2(up ? x * p : x / p);
+  return { t: 'Work out:  ' + fmtN(x) + ' ' + (up ? MUL : DIV) + ' ' + cn(p) + ' =', a: res, inline: true, e: 'Each digit moves ' + k + ' place' + (k > 1 ? 's' : '') + ' ' + (up ? 'to the left' : 'to the right') + ': ' + fmtN(x) + ' ' + (up ? MUL : DIV) + ' ' + cn(p) + ' = ' + fmtN(res), m: { k: 'expr', js: x + (up ? '*' : '/') + p } };
+} });
+
+reg('maths', 'decaddsub', { title: 'Adding and subtracting decimals', instr: '', topic: 'arith', fmt: 'wi', lv: [1, 2, 3], w: 3, gen: function(R, L){
+  var op = R.chance(0.5) ? '+' : MIN, a, b, c = null, dpA, dpB, hint = '';
+  if (L === 1){ a = R.int(21, 299) / 10; b = R.int(11, 159) / 10; if (op === MIN && a <= b){ var t = a; a = b + 0.5; b = t < b ? t : b; } }
+  else if (L === 2){ dpA = R.pick([1, 2]); dpB = dpA === 1 ? 2 : R.pick([1, 2]); a = R.int(Math.pow(10, dpA) * 10, Math.pow(10, dpA) * 99) / Math.pow(10, dpA); b = R.int(Math.pow(10, dpB) * 5, Math.pow(10, dpB) * 40) / Math.pow(10, dpB); if (op === MIN && a <= b) a = r2(b + R.int(5, 40)); if (dpA !== dpB) hint = op === MIN ? 'Hint: Use the \u201CHero Zero\u201D!' : 'Hint: line up the decimal points.'; }
+  else { var wholeA = R.chance(0.5); a = wholeA ? R.int(10, 200) : R.int(1000, 9999) / 100; b = R.int(1001, 9999) / 1000; if (op === MIN){ if (a <= b) a = r2(b + R.int(5, 60)); } else if (R.chance(0.5)) c = R.int(11, 999) / 100; if (op === MIN) hint = 'Hint: Use the \u201CHero Zero\u201D!'; }
+  var dp = Math.max(decimalsOf(a), decimalsOf(b), c === null ? 0 : decimalsOf(c)), js = a + (op === '+' ? '+' : '-') + b + (c === null ? '' : '+' + c), ans = r2(ev(js));
+  var shown = function(x){ return fixedN(x, dp); }, ex = shown(a) + ' ' + op + ' ' + shown(b) + (c === null ? '' : ' + ' + shown(c)) + ' = ' + shown(ans);
+  return { t: 'Work out:  ' + fmtN(a) + ' ' + op + ' ' + fmtN(b) + (c === null ? '' : ' + ' + fmtN(c)) + ' =', a: ans, inline: true, hint: hint, e: 'Add zeros so the decimal places match, then line up the decimal points: ' + ex, m: { k: 'expr', js: js } };
+} });
+
+reg('maths', 'rounddp', { title: 'Rounding decimals', instr: '', topic: 'arith', fmt: 'wi', lv: [1, 2, 3], w: 2, gen: function(R, L){
+  var d, t, xi;
+  if (L === 1){ d = 1; t = 0; xi = R.int(11, 999); }
+  else if (L === 2){ d = R.pick([2, 3]); t = d - 1; xi = R.int(1001, 99999); if (d === 2) xi = R.int(101, 9999); }
+  else { d = R.pick([2, 3, 3]); t = R.int(0, d - 1); if (R.chance(0.45)){ xi = R.int(10, 999) * Math.pow(10, d) + (Math.pow(10, d) - R.int(1, d === 3 ? 9 : 4)); } else xi = R.int(1001, 99999); }
+  var div = Math.pow(10, d - t), half = div / 2, ri = Math.floor((xi + half) / div), pt = Math.pow(10, t), ans = ri / pt, x = xi / Math.pow(10, d);
+  var digit = Math.floor(xi / (div / 10)) % 10, up = digit >= 5, tname = t === 0 ? 'the nearest whole number' : t + ' decimal place' + (t > 1 ? 's' : '');
+  var tp = xi / div, kept = fixedN(Math.floor(xi / div) / pt, t);
+  return { t: 'Round ' + x.toFixed(d) + ' to ' + tname + ':', a: ans, f: function(v){ return v.toFixed(t); }, inline: true, e: 'Look at the digit after the ' + (t === 0 ? 'decimal point' : ordinal(t) + ' decimal place') + ': it is ' + digit + ', which is ' + (up ? '5 or more, so round up' : 'less than 5, so keep the digits') + ' \u2192 ' + ans.toFixed(t), m: { k: 'rounddp', xi: xi, d: d, t: t } };
+} });
+
+var ITEMS = ['notebooks', 'pens', 'rulers', 'pencils', 'stickers', 'apples', 'cakes', 'bananas', 'comics', 'rubbers', 'bookmarks', 'balloons'];
+reg('maths', 'moneychg', { title: 'Money and change', instr: '', topic: 'arith', fmt: 'wi', lv: [1, 2, 3], w: 3, gen: function(R, L){
+  var p = person(R), nm = p[0], kinds = L === 1 ? 1 : L === 2 ? 2 : 3, names = R.sample(ITEMS, kinds), items = [], tot = 0, parts = [], steps = [];
+  names.forEach(function(it, i){
+    var cnt = R.int(2, L === 1 ? 6 : 5), price = L === 1 ? R.int(4, 30) * 5 : (i === 0 ? R.int(20, 79) * 5 : R.int(4, 19) * 5);
+    items.push([cnt, price]); tot += cnt * price; parts.push(cnt + ' ' + it + ' at ' + pfmt(price) + ' each'); steps.push(cnt + ' ' + MUL + ' ' + moneyP(price) + ' = ' + moneyP(cnt * price));
+  });
+  var pay = [500, 1000, 2000, 5000].filter(function(x){ return x > tot; })[0] || 10000;
+  var change = pay - tot, list = parts.length === 1 ? parts[0] : parts.slice(0, -1).join(', ') + ' and ' + parts[parts.length - 1];
+  return { t: nm + ' buys ' + list + '. ' + nm + ' pays with a ' + money(pay / 100).replace('.00', '') + ' note. How much change does ' + nm + ' get?', a: change / 100, f: money, work: true, e: steps.join('; ') + (steps.length > 1 ? '; Total = ' + moneyP(tot) : '') + '; ' + moneyP(pay) + ' ' + MIN + ' ' + moneyP(tot) + ' = ' + moneyP(change), m: { k: 'moneychg', items: items, pay: pay } };
+} });
+
+/* ---- 3. Fractions & percentages ---- */
+function fracRes(n, d){ var g = gcd(n, d); n /= g; d /= g; if (d === 1) return String(n); return n > d ? mixedStr(n, d) : fracStr(n, d); }
+reg('maths', 'fracops', { title: 'Fraction calculations', instr: '', topic: 'frac', fmt: 'wi', lv: [1, 2, 3], w: 4, gen: function(R, L){
+  var v = R.pick(L === 1 ? ['add', 'sub', 'simp'] : L === 2 ? ['add', 'add', 'sub', 'div', 'mul', 'simp'] : ['add', 'sub', 'div', 'mul', 'mixadd', 'mixsub', 'mulw', 'divw']);
+  var n1, d1, n2, d2, op, ans, steps, text, N, D, ra;
+  var pickDen = function(){
+    if (L === 1){ d1 = d2 = R.int(5, 12); return; }
+    if (L === 2){ d1 = R.pick([2, 3, 4, 5, 6, 8, 10]); d2 = d1 * R.pick([1, 2, 2, 3]); if (R.chance(0.5)){ var t = d1; d1 = d2; d2 = t; } return; }
+    var pairs = [[3, 4], [4, 6], [5, 10], [6, 8], [3, 5], [4, 5], [2, 7], [6, 9], [8, 12], [3, 6], [5, 6], [4, 9]]; var p = R.pick(pairs); d1 = p[0]; d2 = p[1]; if (R.chance(0.5)){ var u = d1; d1 = d2; d2 = u; }
+  };
+  if (v === 'add' || v === 'sub'){
+    pickDen(); op = v === 'add' ? '+' : MIN;
+    if (L === 1){ if (v === 'add'){ n1 = R.int(1, d1 - 2); n2 = R.int(1, d1 - n1 - 1); } else { n1 = R.int(3, d1 - 1); n2 = R.int(1, n1 - 1); } }
+    else { n1 = R.int(1, d1 - 1); n2 = R.int(1, d2 - 1); if (v === 'add' && L === 2 && n1 / d1 + n2 / d2 >= 1.5) n2 = 1; if (v === 'sub' && n1 * d2 <= n2 * d1){ var tn = n1, td = d1; n1 = n2; d1 = d2; n2 = tn; d2 = td; if (n1 * d2 === n2 * d1) return null; } }
+    if (L > 1 && (gcd(n1, d1) !== 1 || gcd(n2, d2) !== 1)) return null;
+    D = lcm(d1, d2); N = op === '+' ? n1 * (D / d1) + n2 * (D / d2) : n1 * (D / d1) - n2 * (D / d2); if (N <= 0 || D > 40) return null;
+    ans = fracRes(N, D); var rr = redu(N, D);
+    steps = d1 === d2 ? n1 + '/' + d1 + ' ' + op + ' ' + n2 + '/' + d2 + ' = ' + N + '/' + D : n1 + '/' + d1 + ' ' + op + ' ' + n2 + '/' + d2 + ' = ' + (n1 * D / d1) + '/' + D + ' ' + op + ' ' + (n2 * D / d2) + '/' + D + ' = ' + N + '/' + D;
+    if (rr[1] !== D) steps += ' = ' + plainFr(ans);
+    return { t: 'Calculate:  ' + fracStr(n1, d1) + ' ' + op + ' ' + fracStr(n2, d2) + ' =', a: ans, inline: true, e: steps, m: { k: 'fracops', op: op, a: [n1, d1], b: [n2, d2] } };
+  }
+  if (v === 'mixadd' || v === 'mixsub'){
+    d1 = R.pick([2, 3, 4, 5, 6]); d2 = d1 * R.pick([1, 2]); var w1 = R.int(1, 4), w2 = R.int(1, 3); n1 = R.int(1, d1 - 1); n2 = R.int(1, d2 - 1); if (gcd(n1, d1) !== 1 || gcd(n2, d2) !== 1) return null;
+    var I1 = w1 * d1 + n1, I2 = w2 * d2 + n2; op = v === 'mixadd' ? '+' : MIN; D = lcm(d1, d2); var A = I1 * (D / d1), B = I2 * (D / d2); N = op === '+' ? A + B : A - B;
+    if (N <= 0 || A === B) return null;
+    ans = fracRes(N, D);
+    return { t: 'Calculate:  ' + mixedStr(I1, d1) + ' ' + op + ' ' + mixedStr(I2, d2) + ' =', a: ans, inline: true, e: w1 + ' ' + n1 + '/' + d1 + ' = ' + I1 + '/' + d1 + ' and ' + w2 + ' ' + n2 + '/' + d2 + ' = ' + I2 + '/' + d2 + ' \u2192 ' + A + '/' + D + ' ' + op + ' ' + B + '/' + D + ' = ' + N + '/' + D + ' = ' + plainFr(ans), m: { k: 'fracops', op: op, a: [I1, d1], b: [I2, d2] } };
+  }
+  if (v === 'div'){
+    var r = R.int(1, 5), s = R.int(r + 1, 8); if (gcd(r, s) !== 1) return null;
+    var c = R.int(1, 5), dd = R.int(c + 1, 8); if (gcd(c, dd) !== 1) return null;
+    var mm = R.int(2, L === 2 ? 4 : 6); n1 = r * mm; d1 = s * mm; n2 = c; d2 = dd; N = r * dd; D = s * c; ans = fracRes(N, D);
+    return { t: 'Calculate:  ' + fracStr(n1, d1) + ' ' + DIV + ' ' + fracStr(n2, d2) + ' =', a: ans, inline: true, e: n1 + '/' + d1 + ' = ' + r + '/' + s + ' \u2192 ' + r + '/' + s + ' ' + DIV + ' ' + c + '/' + dd + ' = ' + r + '/' + s + ' ' + MUL + ' ' + dd + '/' + c + ' = ' + N + '/' + D + (gcd(N, D) > 1 || D === 1 || N > D ? ' = ' + plainFr(ans) : ''), m: { k: 'fracops', op: DIV, a: [n1, d1], b: [n2, d2] } };
+  }
+  if (v === 'mul'){
+    d1 = R.pick([3, 4, 5, 6, 8]); d2 = R.pick([2, 3, 4, 5, 7, 9]); n1 = R.int(1, d1 - 1); n2 = R.int(1, d2 - 1); if (L === 3 && R.chance(0.5)){ n1 = R.int(d1 + 1, d1 + 4); }
+    if (gcd(n1, d1) !== 1 || gcd(n2, d2) !== 1) return null;
+    N = n1 * n2; D = d1 * d2; ans = fracRes(N, D);
+    return { t: 'Calculate:  ' + fracStr(n1, d1) + ' ' + MUL + ' ' + fracStr(n2, d2) + ' =', a: ans, inline: true, e: n1 + '/' + d1 + ' ' + MUL + ' ' + n2 + '/' + d2 + ' = ' + N + '/' + D + (gcd(N, D) > 1 || D === 1 ? ' = ' + plainFr(ans) : ''), m: { k: 'fracops', op: MUL, a: [n1, d1], b: [n2, d2] } };
+  }
+  if (v === 'mulw' || v === 'divw'){
+    d1 = R.pick([3, 4, 5, 6, 8, 10]); n1 = R.int(1, d1 - 1); var w = R.int(2, 9);
+    if (v === 'mulw'){ N = n1 * w; D = d1; ans = fracRes(N, D); return { t: 'Calculate:  ' + fracStr(n1, d1) + ' ' + MUL + ' ' + w + ' =', a: ans, inline: true, e: n1 + '/' + d1 + ' ' + MUL + ' ' + w + ' = ' + N + '/' + D + (gcd(N, D) > 1 || D === 1 ? ' = ' + plainFr(ans) : ''), m: { k: 'fracops', op: MUL, a: [n1, d1], b: [w, 1] } }; }
+    N = n1; D = d1 * w; ans = fracRes(N, D);
+    return { t: 'Calculate:  ' + fracStr(n1, d1) + ' ' + DIV + ' ' + w + ' =', a: ans, inline: true, e: n1 + '/' + d1 + ' ' + DIV + ' ' + w + ' = ' + n1 + '/' + d1 + ' ' + MUL + ' 1/' + w + ' = ' + N + '/' + D + (gcd(N, D) > 1 ? ' = ' + plainFr(ans) : ''), m: { k: 'fracops', op: DIV, a: [n1, d1], b: [w, 1] } };
+  }
+  var sb = R.pick([[3, 4], [2, 5], [5, 6], [3, 7], [7, 8], [4, 9], [5, 12], [7, 10], [11, 12], [1, 3], [2, 3]]), f = R.int(2, L === 1 ? 6 : 9); n1 = sb[0] * f; d1 = sb[1] * f;
+  return { t: 'Write ' + fracStr(n1, d1) + ' in its simplest form:', a: fracStr(sb[0], sb[1]), inline: true, e: 'Divide the top and bottom by ' + f + ': ' + n1 + ' ' + DIV + ' ' + f + ' = ' + sb[0] + ' and ' + d1 + ' ' + DIV + ' ' + f + ' = ' + sb[1] + ' \u2192 ' + sb[0] + '/' + sb[1], m: { k: 'fracops', op: 'simp', a: [n1, d1], b: [1, 1] } };
+} });
+
+reg('maths', 'fracpct', { title: 'Fractions to percentages', instr: '', topic: 'frac', fmt: 'wi', lv: [2, 3], w: 2, gen: function(R, L){
+  var base = L === 2 ? [[1, 2], [1, 4], [3, 4], [1, 5], [2, 5], [3, 5], [4, 5], [1, 10], [3, 10], [7, 10], [9, 10], [1, 20], [3, 20], [7, 20], [9, 20], [1, 25], [3, 25], [7, 25], [1, 50]] : [[1, 8], [3, 8], [5, 8], [7, 8], [3, 40], [7, 40], [9, 40], [3, 16], [5, 4], [7, 4], [13, 20], [17, 20], [11, 25], [17, 50], [3, 200]];
+  var b = R.pick(base), m = L === 2 ? R.int(2, 5) : R.int(1, 2), n = b[0] * m, d = b[1] * m, p = r2(n / d * 100);
+  if (decimalsOf(p) > 2) return null;
+  var e = (m > 1 ? n + '/' + d + ' = ' + b[0] + '/' + b[1] + ' \u2192 ' : '') + (100 % b[1] === 0 ? b[0] + '/' + b[1] + ' = ' + (b[0] * 100 / b[1]) + '/100 = ' + fmtN(p) + '%' : b[0] + ' ' + DIV + ' ' + b[1] + ' ' + MUL + ' 100 = ' + fmtN(p) + '%');
+  return { t: 'Convert ' + fracStr(n, d) + ' into a percentage:', a: p, f: function(x){ return fmtN(x) + '%'; }, unit: '%', inline: true, e: e, m: { k: 'fracpct', n: n, d: d } };
+} });
+
+function pctSteps(p, N){
+  var u = N / 10, parts = [], tens = Math.floor(p / 10) * 10, r = r2(p - tens), vals = [];
+  if (tens){ parts.push(tens + '% = ' + fmtN(r2(tens / 10 * u))); vals.push(r2(tens / 10 * u)); }
+  if (r >= 5){ parts.push('5% = ' + fmtN(r2(u / 2))); vals.push(r2(u / 2)); r = r2(r - 5); }
+  if (r >= 2.5){ parts.push('2.5% = ' + fmtN(r2(u / 4))); vals.push(r2(u / 4)); r = r2(r - 2.5); }
+  if (r > 0){ parts.push(fmtN(r) + '% = ' + fmtN(r2(r * u / 10))); vals.push(r2(r * u / 10)); }
+  var tot = r2(p * N / 100);
+  return '10% = ' + fmtN(u) + (parts.length ? '; ' + parts.join('; ') : '') + (vals.length > 1 ? '; ' + vals.map(fmtN).join(' + ') + ' = ' + fmtN(tot) : '');
+}
+reg('maths', 'pctof', { title: 'Percentage of an amount', instr: '', topic: 'frac', fmt: 'wi', lv: [2, 3], w: 3, gen: function(R, L){
+  var p = R.pick(L === 2 ? [10, 20, 25, 50, 5, 30, 40, 15, 60, 75] : [35, 15, 45, 12.5, 17.5, 65, 85, 2.5, 7, 12, 55, 95]), pn = Math.round(p * 10), unit = lcm(1000 / gcd(pn, 1000), 10);
+  var N = unit * Math.max(1, Math.round(R.int(L === 2 ? 60 : 150, L === 2 ? 400 : 900) / unit)), ans = r2(N * p / 100), money_ = R.chance(0.3);
+  if (decimalsOf(ans) > 2 || N > 1000) return null;
+  var e = p === 12.5 ? '12.5% = 1/8 \u2192 ' + N + ' ' + DIV + ' 8 = ' + fmtN(ans) : pctSteps(p, N);
+  return { t: 'Find ' + fmtN(p) + '% of ' + (money_ ? '\u00A3' : '') + N + ':', a: ans, f: money_ ? money : fmtN, work: true, sp: 20, e: e, m: { k: 'pct', p: p, N: N, ans: ans } };
+} });
+
+reg('maths', 'pctchg', { title: 'Percentage increase and decrease', instr: '', topic: 'frac', fmt: 'wi', lv: [2, 3], w: 2, gen: function(R, L){
+  var dec = R.chance(0.55), p = R.pick(L === 2 ? [10, 20, 25, 50, 5, 40, 30] : [12.5, 15, 35, 60, 45, 8, 24, 75, 12]), pn = Math.round(p * 10), unit = lcm(1000 / gcd(pn, 1000), 10);
+  var P = unit * Math.max(1, Math.round(R.int(L === 2 ? 20 : 40, L === 2 ? 200 : 400) / unit)), ch = r2(P * p / 100), Q = dec ? P - ch : P + ch;
+  if (!Number.isInteger(Q) || !Number.isInteger(ch) || P < 10 || Q <= 0) return null;
+  var scen = R.int(0, 2), t, mon = scen < 2;
+  var m = function(x){ return mon ? '\u00A3' + x : String(x); };
+  if (dec){ t = scen === 0 ? 'A jacket originally cost ' + m(P) + '. In a sale, the price decreased to ' + m(Q) + '. Find the percentage decrease:' : scen === 1 ? 'A bike cost ' + m(P) + ' before a discount. After the discount it costs ' + m(Q) + '. Find the percentage decrease:' : 'A school had ' + P + ' pupils. After some left, it had ' + Q + ' pupils. Find the percentage decrease:'; }
+  else { t = scen === 0 ? 'A concert ticket cost ' + m(P) + ' last year. This year it costs ' + m(Q) + '. Find the percentage increase:' : scen === 1 ? 'A game cost ' + m(P) + ' in May. In June the price rose to ' + m(Q) + '. Find the percentage increase:' : 'A village had ' + P + ' people. Now it has ' + Q + ' people. Find the percentage increase:'; }
+  return { t: t, a: p, f: function(x){ return fmtN(x) + '%'; }, unit: '%', work: true, sp: 18, e: 'Change = ' + m(Math.max(P, Q)) + ' ' + MIN + ' ' + m(Math.min(P, Q)) + ' = ' + m(ch) + '; ' + ch + ' ' + DIV + ' ' + P + ' ' + MUL + ' 100 = ' + fmtN(p) + '%', m: { k: 'pctchg', from: P, to: Q } };
+} });
+
+/* ---- 4. Factors, multiples, squares, cubes, divisibility ---- */
+reg('maths', 'hcflcm', { title: 'HCF and LCM', instr: '', topic: 'factors', fmt: 'wi', lv: [1, 2, 3], w: 3, gen: function(R, L){
+  var hcf = R.chance(0.5), three = L === 3 && R.chance(0.4), nums = [], g, tries = 0;
+  if (hcf){
+    g = R.pick(L === 1 ? [2, 3, 4, 5, 6] : [2, 3, 4, 5, 6, 7, 8, 9, 12]);
+    do { nums = []; var cnt = three ? 3 : 2; while (nums.length < cnt){ var u = R.int(2, L === 1 ? 5 : 9); if (nums.indexOf(g * u) < 0) nums.push(g * u); } tries++; } while (nums.map(function(x){ return x / g; }).reduce(gcd) !== 1 && tries < 60);
+    if (nums.map(function(x){ return x / g; }).reduce(gcd) !== 1) return null;
+  } else {
+    do { nums = []; var cnt2 = three ? 3 : 2; while (nums.length < cnt2){ var x = L === 1 ? R.int(2, 10) : L === 2 ? R.int(3, 15) : R.int(three ? 4 : 6, three ? 12 : 30); if (nums.indexOf(x) < 0) nums.push(x); } tries++; }
+    while ((nums.reduce(lcm) > (L === 1 ? 60 : L === 2 ? 120 : 360) || nums.reduce(lcm) === Math.max.apply(null, nums)) && tries < 100);
+    if (nums.reduce(lcm) === Math.max.apply(null, nums)) return null;
+  }
+  var fs = nums.map(primeFacs), lines = nums.map(function(x, i){ return x + ' = ' + facStr(fs[i]); }).join('; '), ans, shared;
+  var count = function(f, p){ return f.filter(function(x){ return x === p; }).length; }, allP = uniq([].concat.apply([], fs)).sort(function(a, b){ return a - b; });
+  if (hcf){ ans = nums.reduce(gcd); shared = []; allP.forEach(function(p){ var c = Math.min.apply(null, fs.map(function(f){ return count(f, p); })); for (var i = 0; i < c; i++) shared.push(p); }); }
+  else { ans = nums.reduce(lcm); shared = []; allP.forEach(function(p){ var c = Math.max.apply(null, fs.map(function(f){ return count(f, p); })); for (var i = 0; i < c; i++) shared.push(p); }); }
+  var list = nums.length === 2 ? nums[0] + ' and ' + nums[1] : nums[0] + ', ' + nums[1] + ' and ' + nums[2];
+  return { t: hcf ? 'Find the Highest Common Factor (HCF) of ' + list + ':' : 'Find the Lowest Common Multiple (LCM) of ' + list + ':', a: ans, inline: true, e: lines + '; ' + (hcf ? 'shared prime factors: ' : 'the most of each prime: ') + facStr(shared) + ' = ' + ans, m: { k: 'hcf2', nums: nums, hcf: hcf } };
+} });
+
+reg('maths', 'ftree', { title: 'Prime factors', instr: '', topic: 'factors', fmt: 'wi', lv: [1, 2, 3], w: 2, gen: function(R, L){
+  var primes = L === 1 ? [2, 3, 5] : L === 2 ? [2, 3, 5, 7, 11] : [2, 3, 5, 7, 11, 13], lo = L === 1 ? 12 : L === 2 ? 40 : 100, hi = L === 1 ? 60 : L === 2 ? 160 : 450, n, f, tries = 0;
+  do { var k = L === 1 ? R.int(3, 4) : L === 2 ? R.int(3, 4) : R.int(4, 5); f = []; for (var i = 0; i < k; i++) f.push(R.pick(primes)); f.sort(function(a, b){ return a - b; }); n = f.reduce(function(a, b){ return a * b; }, 1); tries++; } while ((n < lo || n > hi || uniq(f).length < 2) && tries < 200);
+  if (n < lo || n > hi) return null;
+  var chain = [], cur = n, parts = [];
+  f.forEach(function(p, i){ cur = cur / p; parts.push(p); if (i < f.length - 1) chain.push(facStr(parts) + ' ' + MUL + ' ' + cur); });
+  var dup = uniq(f).length < f.length;
+  return { t: 'Draw a factor tree to find the prime factors of ' + n + ':', a: facStr(f), at: facStr(f) + (dup ? ' (or ' + indexForm(f) + ')' : ''), space: 'Space for factor tree:', sp: 40, fields: [{ l: 'Prime Factors: ', w: 'l' }], e: n + ' = ' + chain.join(' = '), m: { k: 'ftree', n: n } };
+} });
+
+reg('maths', 'sqcube', { title: 'Squares and cubes', instr: '', topic: 'factors', fmt: 'wi', lv: [1, 2, 3], w: 3, gen: function(R, L){
+  var sq = function(x){ return x * x; }, cu = function(x){ return x * x * x; };
+  var v = R.pick(L === 1 ? ['nth', 'val', 'val'] : L === 2 ? ['sum', 'diff', 'val', 'nth', 'sum'] : ['sum', 'diff', 'val2', 'root', 'cubeof']);
+  if (v === 'nth'){ var a = R.int(3, L === 1 ? 10 : 12); return { t: 'What is the ' + ordinal(a) + ' square number?', a: sq(a), inline: true, e: 'The ' + ordinal(a) + ' square number is ' + a + '\u00B2 = ' + a + ' ' + MUL + ' ' + a + ' = ' + sq(a), m: { k: 'expr', js: a + '*' + a } }; }
+  if (v === 'val'){ var b = R.int(3, L === 1 ? 10 : 12), isC = L > 1 && R.chance(0.4); b = isC ? R.int(2, 6) : b; return { t: 'What is ' + b + (isC ? '\u00B3' : '\u00B2') + '?', a: isC ? cu(b) : sq(b), inline: true, e: b + (isC ? '\u00B3 = ' + b + ' ' + MUL + ' ' + b + ' ' + MUL + ' ' + b : '\u00B2 = ' + b + ' ' + MUL + ' ' + b) + ' = ' + (isC ? cu(b) : sq(b)), m: { k: 'expr', js: isC ? b + '*' + b + '*' + b : b + '*' + b } }; }
+  if (v === 'sum' || v === 'diff'){
+    var i = R.int(3, L === 2 ? 9 : 12), j = R.int(2, L === 2 ? 5 : 8), sv = sq(i), cv = cu(j), s = v === 'sum';
+    if (!s && sv <= cv){ var t = sv; sv = cv; cv = t; return { t: 'Find the difference between the ' + ordinal(j) + ' cube number and the ' + ordinal(i) + ' square number:', a: sv - cv, work: true, sp: 14, e: j + '\u00B3 = ' + sv + ' and ' + i + '\u00B2 = ' + cv + ' \u2192 ' + sv + ' ' + MIN + ' ' + cv + ' = ' + (sv - cv), m: { k: 'expr', js: j + '*' + j + '*' + j + '-' + i + '*' + i } }; }
+    return { t: s ? 'Find the sum of the ' + ordinal(i) + ' square number and the ' + ordinal(j) + ' cube number:' : 'Find the difference between the ' + ordinal(i) + ' square number and the ' + ordinal(j) + ' cube number:', a: s ? sv + cv : sv - cv, work: true, sp: 14, e: i + '\u00B2 = ' + sv + ' and ' + j + '\u00B3 = ' + cv + ' \u2192 ' + sv + (s ? ' + ' : ' ' + MIN + ' ') + cv + ' = ' + (s ? sv + cv : sv - cv), m: { k: 'expr', js: i + '*' + i + (s ? '+' : '-') + j + '*' + j + '*' + j } };
+  }
+  if (v === 'val2'){ var x = R.int(4, 12), y = R.int(2, 7), plus = R.chance(0.6); if (!plus && sq(x) <= cu(y)) plus = true; return { t: 'Work out  ' + x + '\u00B2 ' + (plus ? '+' : MIN) + ' ' + y + '\u00B3 =', a: plus ? sq(x) + cu(y) : sq(x) - cu(y), inline: true, e: x + '\u00B2 = ' + sq(x) + ' and ' + y + '\u00B3 = ' + cu(y) + ' \u2192 ' + sq(x) + (plus ? ' + ' : ' ' + MIN + ' ') + cu(y) + ' = ' + (plus ? sq(x) + cu(y) : sq(x) - cu(y)), m: { k: 'expr', js: x + '*' + x + (plus ? '+' : '-') + y + '*' + y + '*' + y } }; }
+  if (v === 'root'){ var r1 = R.int(5, 15), r2_ = R.int(2, 6); return { t: 'Work out  \u221A' + sq(r1) + ' + \u221B' + cu(r2_) + ' =', a: r1 + r2_, inline: true, e: '\u221A' + sq(r1) + ' = ' + r1 + ' because ' + r1 + ' ' + MUL + ' ' + r1 + ' = ' + sq(r1) + '; \u221B' + cu(r2_) + ' = ' + r2_ + ' because ' + r2_ + '\u00B3 = ' + cu(r2_) + ' \u2192 ' + r1 + ' + ' + r2_ + ' = ' + (r1 + r2_), m: { k: 'expr', js: r1 + '+' + r2_ } }; }
+  var cb = R.int(3, 10); return { t: 'What is the cube of ' + cb + '?', a: cu(cb), inline: true, e: cb + ' ' + MUL + ' ' + cb + ' ' + MUL + ' ' + cb + ' = ' + cu(cb), m: { k: 'expr', js: cb + '*' + cb + '*' + cb } };
+} });
+
+function digitsOf(n){ return String(n).split('').map(Number); }
+function sumStr(ds){ return ds.join(' + ') + ' = ' + ds.reduce(function(a, b){ return a + b; }, 0); }
+reg('maths', 'divis', { title: 'Divisibility', instr: '', topic: 'factors', fmt: 'wi', lv: [1, 2, 3], w: 2, gen: function(R, L){
+  var d = R.pick(L === 1 ? [2, 5, 10] : L === 2 ? [3, 9, 6, 4, 3] : [3, 4, 6, 8, 9, 12]), lo = L === 1 ? 100 : L === 2 ? 1000 : 1000, hi = L === 1 ? 999 : L === 2 ? 9999 : 99999, yes = R.chance(0.5), n;
+  n = d * R.int(Math.ceil(lo / d), Math.floor(hi / d)); if (!yes) n += R.int(1, d - 1);
+  var ds = digitsOf(n), last = ds[ds.length - 1], s = ds.reduce(function(a, b){ return a + b; }, 0), is = n % d === 0, why;
+  var l2 = n % 100, l3 = n % 1000, pad = function(x, k){ var t = String(x); while (t.length < k) t = '0' + t; return t; };
+  if (d === 2) why = 'The last digit is ' + last + ', which is ' + (last % 2 === 0 ? 'even' : 'odd');
+  else if (d === 5) why = 'The last digit is ' + last + (is ? ', so it ends in 0 or 5' : ', which is not 0 or 5');
+  else if (d === 10) why = 'The last digit is ' + last + (is ? ', so it ends in 0' : ', not 0');
+  else if (d === 3 || d === 9) why = sumStr(ds) + ', which is ' + (s % d === 0 ? '' : 'not ') + 'divisible by ' + d;
+  else if (d === 4) why = 'The last two digits are ' + pad(l2, 2) + '; ' + l2 + ' ' + DIV + ' 4 ' + (l2 % 4 === 0 ? '= ' + l2 / 4 + ' exactly' : 'is not exact');
+  else if (d === 8) why = 'The last three digits are ' + pad(l3, 3) + '; ' + l3 + ' ' + DIV + ' 8 ' + (l3 % 8 === 0 ? '= ' + l3 / 8 + ' exactly' : 'is not exact');
+  else if (d === 6) why = 'It must be even and divisible by 3: last digit ' + last + ' is ' + (last % 2 === 0 ? 'even' : 'odd') + '; ' + sumStr(ds) + ' is ' + (s % 3 === 0 ? '' : 'not ') + 'divisible by 3';
+  else why = 'It must be divisible by 3 and 4: ' + sumStr(ds) + ' is ' + (s % 3 === 0 ? '' : 'not ') + 'divisible by 3; last two digits ' + pad(l2, 2) + ' ' + (l2 % 4 === 0 ? 'are' : 'are not') + ' divisible by 4';
+  return { t: 'Is ' + commas(n) + ' divisible by ' + d + '? Answer Yes or No, and show your rule check:', a: is ? 'Yes' : 'No', fields: [{ l: '' }, { l: 'Rule Check: ', s: ' | ', w: 'l' }], e: why, m: { k: 'divis', n: n, d: d } };
+} });
+
+/* ---- 5. Venn diagrams & sequences ---- */
+var VPAIRS = [['Swimming', 'Tennis'], ['Art', 'Music'], ['Football', 'Hockey'], ['Pizza', 'Pasta'], ['Reading', 'Drawing'], ['Chess', 'Draughts'], ['Cats', 'Dogs']];
+reg('maths', 'venn', { title: 'Venn diagram problems', instr: '', topic: 'venn', fmt: 'wi', lv: [1, 2, 3], w: 3, gen: function(R, L){
+  var pr = R.pick(VPAIRS), X = pr[0], Y = pr[1], form = R.pick(L === 1 ? ['union'] : L === 2 ? ['union', 'setB', 'neither'] : ['setB', 'neither', 'both', 'diff']), t, a, b, both, neither, T, ans, e;
+  if (form === 'union'){
+    both = R.int(2, L === 1 ? 5 : 9); a = both + R.int(4, 16); b = both + R.int(3, 14); ans = a + b - both;
+    t = a + ' children like ' + X + '. ' + b + ' children like ' + Y + '. ' + both + ' children like both. How many children are there altogether?';
+    e = '(' + a + ' ' + MIN + ' ' + both + ') + (' + b + ' ' + MIN + ' ' + both + ') + ' + both + ' = ' + (a - both) + ' + ' + (b - both) + ' + ' + both + ' = ' + ans; T = ans; neither = 0;
+  } else if (form === 'setB'){
+    T = R.int(28, 45); neither = R.int(2, 6); both = R.int(3, 8); var inC = T - neither; a = both + R.int(5, 16); if (a >= inC) a = inC - 4; ans = inC - a + both; if (ans < both || a < both) return null; b = ans;
+    t = 'There are ' + T + ' children in a class. ' + both + ' like both ' + X + ' and ' + Y + '. ' + neither + ' like neither ' + X + ' nor ' + Y + '. ' + a + ' like ' + X + '. How many children like ' + Y + '?';
+    e = 'In circles = ' + T + ' ' + MIN + ' ' + neither + ' = ' + inC + '; ' + X + ' only = ' + a + ' ' + MIN + ' ' + both + ' = ' + (a - both) + '; ' + Y + ' only = ' + inC + ' ' + MIN + ' ' + (a - both) + ' ' + MIN + ' ' + both + ' = ' + (inC - a) + '; Total ' + Y + ' = ' + (inC - a) + ' + ' + both + ' = ' + ans;
+  } else if (form === 'neither'){
+    T = R.int(26, 40); both = R.int(3, 8); a = both + R.int(4, 12); b = both + R.int(3, 11); var un = a + b - both; if (un >= T) return null; neither = T - un; ans = neither;
+    t = 'In a class of ' + T + ' children, ' + a + ' like ' + X + ', ' + b + ' like ' + Y + ' and ' + both + ' like both. How many children like neither?';
+    e = 'Like at least one = ' + a + ' + ' + b + ' ' + MIN + ' ' + both + ' = ' + un + '; Neither = ' + T + ' ' + MIN + ' ' + un + ' = ' + ans;
+  } else if (form === 'both'){
+    T = R.int(30, 48); neither = R.chance(0.5) ? 0 : R.int(2, 5); var inC2 = T - neither; both = R.int(3, 10); a = R.int(both + 4, inC2 - 3); b = inC2 - a + both; if (b <= both || b >= inC2) return null; ans = both;
+    t = 'In a group of ' + T + ' children, ' + a + ' like ' + X + ' and ' + b + ' like ' + Y + '. ' + (neither ? neither + ' children like neither.' : 'Every child likes at least one of them.') + ' How many children like both?';
+    e = (neither ? 'Like at least one = ' + T + ' ' + MIN + ' ' + neither + ' = ' + inC2 : 'Every child likes at least one: ' + inC2) + '; ' + a + ' + ' + b + ' = ' + (a + b) + '; Both = ' + (a + b) + ' ' + MIN + ' ' + inC2 + ' = ' + ans;
+  } else {
+    T = R.int(30, 45); neither = R.int(1, 5); both = R.int(3, 8); a = both + R.int(4, 12); b = both + R.int(4, 12); if (a + b - both + neither > T) return null; ans = a + b - 2 * both;
+    t = 'In a class of ' + T + ' children, ' + a + ' like ' + X + ', ' + b + ' like ' + Y + ' and ' + both + ' like both. How many children like one of them but not the other?';
+    e = X + ' only = ' + a + ' ' + MIN + ' ' + both + ' = ' + (a - both) + '; ' + Y + ' only = ' + b + ' ' + MIN + ' ' + both + ' = ' + (b - both) + '; ' + (a - both) + ' + ' + (b - both) + ' = ' + ans; neither = T - (a + b - both);
+  }
+  return { t: t, a: ans, unit: 'children', work: true, sp: 18, e: e, m: { k: 'venn', form: form, T: T, a: a, b: b, both: both, neither: neither } };
+} });
+
+reg('maths', 'seq', { title: 'Number sequences', instr: '', topic: 'venn', fmt: 'wi', lv: [1, 2, 3], w: 3, gen: function(R, L){
+  var kinds = L === 1 ? ['add', 'add', 'sub', 'dbl'] : L === 2 ? ['lin', 'lin', 'diffs', 'alt1', 'fib'] : ['lin', 'alt2', 'alt2', 'diffs', 'fib'], kind = R.pick(kinds), terms = [], rule = { kind: kind }, e, i, x;
+  if (kind === 'add'){ var k = R.int(3, 14), s = R.int(2, 60); terms = [s]; for (i = 1; i < 6; i++) terms.push(terms[i - 1] + k); rule.k = k; e = 'Add ' + k + ' each time: ' + terms[4] + ' + ' + k + ' = ' + terms[5]; }
+  else if (kind === 'sub'){ var k2 = R.int(3, 12), s2 = R.int(70, 150); terms = [s2]; for (i = 1; i < 6; i++) terms.push(terms[i - 1] - k2); rule.k = -k2; e = 'Subtract ' + k2 + ' each time: ' + terms[4] + ' ' + MIN + ' ' + k2 + ' = ' + terms[5]; }
+  else if (kind === 'dbl'){ var s3 = R.int(2, 9), m = R.pick([2, 2, 3]); terms = [s3]; for (i = 1; i < 6; i++) terms.push(terms[i - 1] * m); rule.a = m; rule.b = 0; e = 'Multiply by ' + m + ' each time: ' + terms[4] + ' ' + MUL + ' ' + m + ' = ' + terms[5]; }
+  else if (kind === 'lin'){
+    var a, b, st, tries = 0, lim = L === 2 ? 1500 : 6000;
+    do { a = R.pick(L === 2 ? [2, 3, 3] : [2, 3, 3, 4, 5]); st = R.int(1, a > 3 ? 4 : 9); b = R.pick(L === 2 ? [-1, -2, -3, 1, 2, 3, 4] : [-5, -4, -3, -2, -1, 1, 2, 3, 4, 5, 6]); terms = [st]; for (i = 1; i < 6; i++) terms.push(terms[i - 1] * a + b); tries++; }
+    while ((terms.some(function(x2, ix){ return x2 < 1 || x2 > lim || (ix > 0 && x2 <= terms[ix - 1]); })) && tries < 120);
+    if (terms.some(function(x2){ return x2 < 1 || x2 > lim; })) return null;
+    rule.a = a; rule.b = b; e = 'Rule: ' + MUL + ' ' + a + ' ' + (b < 0 ? MIN + ' ' + Math.abs(b) : '+ ' + b) + ' \u2192 ' + terms[4] + ' ' + MUL + ' ' + a + ' ' + (b < 0 ? MIN + ' ' + Math.abs(b) : '+ ' + b) + ' = ' + terms[5];
+  }
+  else if (kind === 'diffs'){ var d0 = R.int(2, 6), c = R.int(1, L === 2 ? 2 : 4), s4 = R.int(1, 20), ds = []; terms = [s4]; for (i = 1; i < 6; i++){ var dd = d0 + (i - 1) * c; ds.push(dd); terms.push(terms[i - 1] + dd); } rule.d0 = d0; rule.c = c; e = 'The differences are ' + ds.slice(0, 4).join(', ') + ' (going up by ' + c + ' each time), so the next difference is ' + ds[4] + ': ' + terms[4] + ' + ' + ds[4] + ' = ' + terms[5]; }
+  else if (kind === 'alt1'){ var pa = R.int(3, 9), pb = R.int(1, pa - 1), s5 = R.int(5, 30); terms = [s5]; for (i = 1; i < 6; i++) terms.push(i % 2 === 1 ? terms[i - 1] + pa : terms[i - 1] - pb); rule.ops = [['+', pa], [MIN, pb]]; e = 'Alternating rule: + ' + pa + ', then ' + MIN + ' ' + pb + ' \u2192 ' + terms[4] + ' ' + MIN + ' ' + pb + ' ... next is the ' + (terms.length % 2 === 0 ? '+ ' + pa : MIN + ' ' + pb) + ' step: ' + terms[4] + ' ' + (terms.length === 6 && 5 % 2 === 1 ? '+ ' + pa : MIN + ' ' + pb) + ' = ' + terms[5]; }
+  else if (kind === 'fib'){ var f0 = R.int(1, 9), f1 = R.int(2, 9); terms = [f0, f1]; for (i = 2; i < 6; i++) terms.push(terms[i - 2] + terms[i - 1]); e = 'Add the two previous numbers: ' + terms[3] + ' + ' + terms[4] + ' = ' + terms[5]; rule.kind = 'fib'; }
+  else {
+    var pairs = [[['\u00F7', 2], ['+', R.int(3, 12)]], [[MUL, 2], [MIN, R.int(1, 9)]], [['+', R.int(3, 12)], [MUL, 2]], [[MIN, R.int(2, 9)], ['\u00F7', 2]], [[MUL, 3], [MIN, R.int(1, 9)]], [[MUL, 2], ['+', R.int(1, 9)]]], tries2 = 0, ok;
+    do { var ops = R.pick(pairs), s6 = R.int(4, 60); terms = [s6]; ok = true; for (i = 1; i < 6; i++){ var o = ops[(i - 1) % 2]; x = o[0] === '+' ? terms[i - 1] + o[1] : o[0] === MIN ? terms[i - 1] - o[1] : o[0] === MUL ? terms[i - 1] * o[1] : terms[i - 1] / o[1]; if (!Number.isInteger(x) || x < 1 || x > 5000) ok = false; terms.push(x); } tries2++; } while (!ok && tries2 < 200);
+    if (!ok) return null;
+    rule.ops = ops; var lo2 = ops[4 % 2]; e = 'Alternating rule: ' + ops[0][0] + ' ' + ops[0][1] + ', then ' + ops[1][0] + ' ' + ops[1][1] + ' \u2192 ' + terms[4] + ' ' + lo2[0] + ' ' + lo2[1] + ' = ' + terms[5];
+  }
+  if (kind === 'alt1'){ var o1 = rule.ops[4 % 2]; e = 'Alternating rule: + ' + rule.ops[0][1] + ', then ' + MIN + ' ' + rule.ops[1][1] + ' \u2192 ' + terms[4] + ' ' + o1[0] + ' ' + o1[1] + ' = ' + terms[5]; }
+  return { t: 'Find the next number in this sequence:\n' + terms.slice(0, 5).map(fmtN).join(',   ') + ',   ', a: terms[5], inline: true, e: e, m: { k: 'seq', terms: terms, rule: rule } };
+} });
+
+/* ---- 6. 2D area, perimeter, algebraic word problems ---- */
+reg('maths', 'area2d', { title: 'Area of 2D shapes', instr: '', topic: 'area2d', fmt: 'wi', lv: [1, 2, 3], w: 4, gen: function(R, L){
+  var v = R.pick(L === 1 ? ['rect', 'rect', 'tri', 'rectside'] : L === 2 ? ['rectd', 'trih', 'trap', 'tri', 'rectside'] : ['rectd', 'trih', 'trapd', 'tribase', 'trapd']), t, ans, e, vals, u2 = 'cm\u00B2';
+  var dm = function(x){ return fmtN(x) + ' cm'; };
+  if (v === 'rect'){ var l = R.int(4, 14), w = R.int(2, 9); if (l === w) l++; ans = l * w; t = 'Find the area of a rectangle if its length is ' + dm(l) + ' and its width is ' + dm(w) + ':'; e = l + ' ' + MUL + ' ' + w + ' = ' + ans + ' cm\u00B2'; vals = { kind: 'rect', l: l, w: w }; }
+  else if (v === 'rectd'){ var l2 = R.int(25, L === 2 ? 95 : 190) / 10, w2 = R.int(21, L === 2 ? 69 : 99) / 10; ans = r2(l2 * w2); t = 'Find the area of a rectangle if its length is ' + dm(l2) + ' and its width is ' + dm(w2) + ':'; e = fmtN(l2) + ' ' + MUL + ' ' + fmtN(w2) + ': ' + Math.round(l2 * 10) + ' ' + MUL + ' ' + Math.round(w2 * 10) + ' = ' + cn(Math.round(l2 * 10) * Math.round(w2 * 10)) + ' \u2192 2 decimal places \u2192 ' + fmtN(ans) + ' cm\u00B2'; vals = { kind: 'rect', l: l2, w: w2 }; }
+  else if (v === 'tri'){ var b = R.int(4, 18), h = R.int(3, 14); if ((b * h) % 2) b++; ans = b * h / 2; t = 'Find the area of a triangle with a base of ' + dm(b) + ' and a perpendicular height of ' + dm(h) + ':'; e = 'Area = base ' + MUL + ' height ' + DIV + ' 2 = ' + b + ' ' + MUL + ' ' + h + ' ' + DIV + ' 2 = ' + b * h + ' ' + DIV + ' 2 = ' + ans + ' cm\u00B2'; vals = { kind: 'tri', b: b, h: h }; }
+  else if (v === 'trih'){ var b2 = R.pick([6, 8, 10, 12, 14, 16, 18, 20, 24]), h2 = R.int(3, 15), A = b2 * h2 / 2; ans = h2; t = 'Find the height of a triangle if its area is ' + A + ' cm\u00B2 and its base is ' + dm(b2) + ':'; e = A + ' ' + MUL + ' 2 = ' + A * 2 + ' \u2192 ' + A * 2 + ' ' + DIV + ' ' + b2 + ' = ' + h2 + ' cm'; u2 = 'cm'; vals = { kind: 'trih', A: A, b: b2 }; }
+  else if (v === 'tribase'){ var b3 = R.int(41, 160) / 10, h3 = R.pick([4, 5, 6, 8, 10]), A3 = r2(b3 * h3 / 2); if (decimalsOf(A3) > 2) return null; ans = b3; t = 'Find the base of a triangle if its area is ' + fmtN(A3) + ' cm\u00B2 and its height is ' + dm(h3) + ':'; e = fmtN(A3) + ' ' + MUL + ' 2 = ' + fmtN(A3 * 2) + ' \u2192 ' + fmtN(A3 * 2) + ' ' + DIV + ' ' + h3 + ' = ' + fmtN(b3) + ' cm'; u2 = 'cm'; vals = { kind: 'tribase', A: A3, h: h3 }; }
+  else if (v === 'trap' || v === 'trapd'){ var pa, pb, hh; if (v === 'trap'){ pa = R.int(3, 10); pb = R.int(pa + 1, 14); hh = R.int(3, 9); } else { pa = R.int(21, 80) / 10; pb = r2(pa + R.int(5, 45) / 10); hh = R.pick([4, 5, 6, 8, 10]); } ans = r2((pa + pb) / 2 * hh); if (decimalsOf(ans) > 2) return null; t = 'Find the area of a trapezium if its two parallel sides are ' + dm(pa) + ' and ' + dm(pb) + ', and its height is ' + dm(hh) + ':'; e = '(' + fmtN(pa) + ' + ' + fmtN(pb) + ') ' + DIV + ' 2 ' + MUL + ' ' + hh + ' = ' + fmtN(r2(pa + pb)) + ' ' + DIV + ' 2 ' + MUL + ' ' + hh + ' = ' + fmtN(r2((pa + pb) / 2)) + ' ' + MUL + ' ' + hh + ' = ' + fmtN(ans) + ' cm\u00B2'; vals = { kind: 'trap', a: pa, b: pb, h: hh }; }
+  else { var l3 = R.int(6, 18), w3 = R.int(3, 12), A4 = l3 * w3; ans = w3; t = 'A rectangle has an area of ' + A4 + ' cm\u00B2 and a length of ' + dm(l3) + '. Find its width:'; e = A4 + ' ' + DIV + ' ' + l3 + ' = ' + w3 + ' cm'; u2 = 'cm'; vals = { kind: 'rectside', A: A4, l: l3 }; }
+  return { t: t, a: ans, unit: u2, work: true, sp: 18, e: e, m: { k: 'area2d', v: vals, ans: ans } };
+} });
+
+var ALTHINGS = ['cards', 'stickers', 'marbles', 'sweets', 'stamps', 'coins', 'books'];
+reg('maths', 'algword', { title: 'Algebra word problems', instr: '', topic: 'area2d', fmt: 'wi', lv: [1, 2, 3], w: 3, gen: function(R, L){
+  var v = R.pick(L === 1 ? ['sumdiff', 'sumdiff'] : L === 2 ? ['perim', 'sumdiff', 'perim'] : ['perim', 'times', 'perim2', 'sumdiff']);
+  if (v === 'sumdiff'){
+    var p1 = person(R), p2 = person(R, p1[0]), th = R.pick(ALTHINGS), diff = R.int(L === 1 ? 4 : 6, L === 1 ? 14 : 30), small = R.int(L === 1 ? 8 : 12, L === 1 ? 30 : 70), big = small + diff, tot = small + big, less = R.chance(0.5);
+    var t = less ? p1[0] + ' has ' + diff + ' ' + th + ' less than ' + p2[0] + '. Together they have ' + tot + ' ' + th + '. How many ' + th + ' does each person have?' : p2[0] + ' has ' + diff + ' ' + th + ' more than ' + p1[0] + '. Together they have ' + tot + ' ' + th + '. How many ' + th + ' does each person have?';
+    return { t: t, a: p1[0] + ' = ' + small + ' ' + th + ', ' + p2[0] + ' = ' + big + ' ' + th, fields: [{ l: p1[0] + ' = ', u: th }, { l: p2[0] + ' = ', u: th }], work: true, sp: 20, e: tot + ' ' + MIN + ' ' + diff + ' = ' + (tot - diff) + ' \u2192 ' + (tot - diff) + ' ' + DIV + ' 2 = ' + small + ' ' + p1[0] + '; ' + small + ' + ' + diff + ' = ' + big + ' ' + p2[0], m: { k: 'algword', kind: 'sumdiff', tot: tot, diff: diff, x: small, y: big } };
+  }
+  if (v === 'times'){
+    var q1 = person(R), q2 = person(R, q1[0]), th2 = R.pick(ALTHINGS), k = R.int(2, 5), unit = R.int(4, 16), tot2 = unit * (k + 1);
+    return { t: q1[0] + ' has ' + k + ' times as many ' + th2 + ' as ' + q2[0] + '. Together they have ' + tot2 + ' ' + th2 + '. How many ' + th2 + ' does each person have?', a: q1[0] + ' = ' + unit * k + ' ' + th2 + ', ' + q2[0] + ' = ' + unit + ' ' + th2, fields: [{ l: q1[0] + ' = ', u: th2 }, { l: q2[0] + ' = ', u: th2 }], work: true, sp: 20, e: 'There are ' + k + ' + 1 = ' + (k + 1) + ' equal parts: ' + tot2 + ' ' + DIV + ' ' + (k + 1) + ' = ' + unit + ' ' + q2[0] + '; ' + unit + ' ' + MUL + ' ' + k + ' = ' + unit * k + ' ' + q1[0], m: { k: 'algword', kind: 'times', tot: tot2, times: k, x: unit * k, y: unit } };
+  }
+  if (v === 'perim'){
+    var w = R.int(3, L === 2 ? 20 : 30), d = R.int(2, L === 2 ? 12 : 18), len = w + d, P = 2 * (w + len);
+    return { t: 'The length of a rectangle is ' + d + ' cm bigger than its width. Its perimeter is ' + P + ' cm. Find the length and width.', a: 'Length = ' + len + ' cm, Width = ' + w + ' cm', fields: [{ l: 'Length = ', u: 'cm' }, { l: 'Width = ', u: 'cm' }], work: true, sp: 22, e: P + ' ' + DIV + ' 2 = ' + P / 2 + ' \u2192 ' + P / 2 + ' ' + MIN + ' ' + d + ' = ' + (P / 2 - d) + ' \u2192 ' + (P / 2 - d) + ' ' + DIV + ' 2 = ' + w + ' width; ' + w + ' + ' + d + ' = ' + len + ' length', m: { k: 'algword', kind: 'perim', P: P, diff: d, x: len, y: w } };
+  }
+  var w2 = R.int(3, 18), kk = R.pick([2, 3, 4]), len2 = kk * w2, P2 = 2 * (w2 + len2);
+  return { t: 'The length of a rectangle is ' + (kk === 2 ? 'twice' : kk + ' times') + ' its width. Its perimeter is ' + P2 + ' cm. Find the length and width.', a: 'Length = ' + len2 + ' cm, Width = ' + w2 + ' cm', fields: [{ l: 'Length = ', u: 'cm' }, { l: 'Width = ', u: 'cm' }], work: true, sp: 22, e: P2 + ' ' + DIV + ' 2 = ' + P2 / 2 + ' = ' + (kk + 1) + ' widths \u2192 ' + P2 / 2 + ' ' + DIV + ' ' + (kk + 1) + ' = ' + w2 + ' width; ' + w2 + ' ' + MUL + ' ' + kk + ' = ' + len2 + ' length', m: { k: 'algword', kind: 'perim2', P: P2, times: kk, x: len2, y: w2 } };
+} });
+
+/* ---- 7. 3D volume and surface area ---- */
+var CONV_NOTE = '(Remember to convert all measurements into cm first!)';
+function solidGen(R, L, group){
+  var v = R.pick(group === 'vol' ? (L === 1 ? ['cuboidV', 'cubeV'] : L === 2 ? ['cubeV', 'cuboidV', 'cuboidV'] : ['cubeV', 'cuboidV', 'missH', 'cubeEdgeV', 'cuboidV']) : (L === 1 ? ['cubeSA', 'cuboidSA'] : L === 2 ? ['cubeSA', 'cuboidSA', 'cuboidSA'] : ['cuboidSA', 'cubeSA', 'cubeEdgeSA', 'cuboidSA']));
+  var conv = false;
+  var dim = function(cmv){ // returns [text, converted?]
+    if (L === 1) return cmv + ' cm';
+    var c = R.int(0, 9), s;
+    if (c < 4 || (c === 4 && L === 2 && R.chance(0.5))) return cmv + ' cm';
+    if (c < 7){ conv = true; return cmv * 10 + ' mm'; }
+    conv = true; s = fmtN(cmv / 100); return s + ' m';
+  };
+  var maxE = L === 1 ? 6 : L === 2 ? 9 : 12, t, ans, e, u = 'cm\u00B3', vals;
+  if (v === 'cubeV' || v === 'cubeSA'){
+    var a = R.int(2, maxE), tx = L === 1 ? a + ' cm' : dim(a); if (tx.slice(-1) === 'm' && tx.indexOf(' m') > 0 && a > 9) tx = a + ' cm';
+    var cv = conv && tx.indexOf('cm') < 0, convStep = cv ? tx + ' = ' + a + ' cm \u2192 ' : '';
+    if (v === 'cubeV'){ ans = a * a * a; t = 'Find the volume of a cube where each edge measures ' + tx + ':'; e = convStep + a + ' ' + MUL + ' ' + a + ' ' + MUL + ' ' + a + ' = ' + ans + ' cm\u00B3'; }
+    else { ans = 6 * a * a; u = 'cm\u00B2'; t = 'Find the surface area of a cube with sides measuring ' + tx + ':'; e = convStep + '6 ' + MUL + ' (' + a + ' ' + MUL + ' ' + a + ') = 6 ' + MUL + ' ' + a * a + ' = ' + ans + ' cm\u00B2'; }
+    vals = { kind: v, dims: [a] };
+    return { t: t, a: ans, unit: u, work: true, sp: 16, note: cv ? CONV_NOTE : '', e: e, m: { k: 'solid3', v: vals, ans: ans } };
+  }
+  if (v === 'cuboidV' || v === 'cuboidSA'){
+    var l = R.int(3, maxE + 3), w = R.int(2, maxE), h = R.int(2, maxE - 1 > 2 ? maxE - 1 : 3); if (l === w && w === h) l++;
+    var conv0 = false, dl = L === 1 ? l + ' cm' : dim(l), dw = L === 1 ? w + ' cm' : (conv ? w + ' cm' : dim(w)), dh = h + ' cm';
+    if (L > 1 && R.chance(0.3)) dh = dim(h);
+    if (dl.indexOf(' m') > 0 && l > 9) { dl = l + ' cm'; }
+    var cvt = conv && (dl.indexOf('cm') < 0 || dw.indexOf('cm') < 0 || dh.indexOf('cm') < 0), cs = [];
+    [[dl, l], [dw, w], [dh, h]].forEach(function(p){ if (p[0].indexOf(' cm') < 0) cs.push(p[0] + ' = ' + p[1] + ' cm'); });
+    var cstep = cs.length ? cs.join(', ') + ' \u2192 ' : '';
+    if (v === 'cuboidV'){ ans = l * w * h; t = 'Find the volume of a cuboid measuring ' + dl + ' long, ' + dw + ' wide, and ' + dh + ' high:'; e = cstep + l + ' ' + MUL + ' ' + w + ' ' + MUL + ' ' + h + ' = ' + ans + ' cm\u00B3'; }
+    else { ans = 2 * (l * w + l * h + w * h); u = 'cm\u00B2'; t = 'Find the surface area of a cuboid measuring ' + dl + ' long, ' + dw + ' wide, and ' + dh + ' high:'; e = cstep + '2 ' + MUL + ' (' + l + ' ' + MUL + ' ' + w + ' + ' + l + ' ' + MUL + ' ' + h + ' + ' + w + ' ' + MUL + ' ' + h + ') = 2 ' + MUL + ' (' + l * w + ' + ' + l * h + ' + ' + w * h + ') = 2 ' + MUL + ' ' + (l * w + l * h + w * h) + ' = ' + ans + ' cm\u00B2'; }
+    return { t: t, a: ans, unit: u, work: true, sp: 18, note: cvt ? CONV_NOTE : '', e: e, m: { k: 'solid3', v: { kind: v, dims: [l, w, h] }, ans: ans } };
+  }
+  if (v === 'missH'){ var l2 = R.int(3, 10), w2 = R.int(2, 8), h2 = R.int(2, 9), V = l2 * w2 * h2; return { t: 'A cuboid has a volume of ' + V + ' cm\u00B3. Its length is ' + l2 + ' cm and its width is ' + w2 + ' cm. Find its height:', a: h2, unit: 'cm', work: true, sp: 16, e: l2 + ' ' + MUL + ' ' + w2 + ' = ' + l2 * w2 + ' \u2192 ' + V + ' ' + DIV + ' ' + l2 * w2 + ' = ' + h2 + ' cm', m: { k: 'solid3', v: { kind: 'missH', dims: [l2, w2], V: V }, ans: h2 } }; }
+  if (v === 'cubeEdgeV'){ var e1 = R.int(2, 10); return { t: 'A cube has a volume of ' + e1 * e1 * e1 + ' cm\u00B3. Find the length of one edge:', a: e1, unit: 'cm', work: true, sp: 14, e: 'Find the number that multiplies by itself three times to give ' + e1 * e1 * e1 + ': ' + e1 + ' ' + MUL + ' ' + e1 + ' ' + MUL + ' ' + e1 + ' = ' + e1 * e1 * e1 + ', so the edge is ' + e1 + ' cm', m: { k: 'solid3', v: { kind: 'cubeEdgeV', V: e1 * e1 * e1 }, ans: e1 } }; }
+  var e2 = R.int(2, 12); return { t: 'A cube has a surface area of ' + 6 * e2 * e2 + ' cm\u00B2. Find the length of one edge:', a: e2, unit: 'cm', work: true, sp: 16, e: 'One face = ' + 6 * e2 * e2 + ' ' + DIV + ' 6 = ' + e2 * e2 + ' cm\u00B2 \u2192 ' + e2 + ' ' + MUL + ' ' + e2 + ' = ' + e2 * e2 + ', so the edge is ' + e2 + ' cm', m: { k: 'solid3', v: { kind: 'cubeEdgeSA', SA: 6 * e2 * e2 }, ans: e2 } };
+}
+reg('maths', 'volume3', { title: 'Volume', instr: '', topic: 'solid', fmt: 'wi', lv: [1, 2, 3], w: 5, gen: function(R, L){ return solidGen(R, L, 'vol'); } });
+reg('maths', 'sa3', { title: 'Surface area', instr: '', topic: 'solid', fmt: 'wi', lv: [1, 2, 3], w: 5, gen: function(R, L){ return solidGen(R, L, 'sa'); } });
+
+/* ---- 8. Inverse operations ---- */
+function inverseGen(R, L, group){
+  var kind = R.pick(group === 'a' ? (L === 1 ? ['think'] : ['think', 'think2']) : (L === 1 ? ['machine'] : ['machine', 'story', 'machine']));
+  var nOps = L === 1 ? 2 : L === 2 ? R.int(2, 3) : R.int(3, 4), grid = L === 1 ? 1 : L === 2 ? 0.5 : 0.25, ops, start, vals, ok, tries = 0, story = kind === 'story';
+  var fam = function(o){ return (o === '+' || o === MIN) ? 'a' : 'm'; };
+  var pickOp = function(prev){
+    var o, g = 0;
+    do { o = story ? R.pick(['\u00F7', '+', MIN, '+', MIN, MUL]) : R.pick(['+', MIN, MUL, '\u00F7', MUL, '+']); } while (prev && fam(prev) === fam(o) && g++ < 40);
+    var v2;
+    if (o === '+') v2 = R.int(2, 20); else if (o === MIN) v2 = R.int(2, 15);
+    else if (o === MUL) v2 = story ? 2 : (L === 3 && R.chance(0.3) ? 0.5 : R.int(2, 9)); else v2 = story ? 2 : R.pick([2, 3, 4, 5, 8]);
+    return [o, v2];
+  };
+  do {
+    ops = []; for (var i = 0; i < nOps; i++) ops.push(pickOp(i ? ops[i - 1][0] : null));
+    start = story ? R.int(4, 40) : (L === 3 && kind === 'machine' && R.chance(0.4) ? R.int(2, 20) + 0.5 : R.int(2, 40)); vals = [start]; ok = true;
+    for (i = 0; i < nOps; i++){ var cur = vals[i], o2 = ops[i][0], w2 = ops[i][1], nx = o2 === '+' ? cur + w2 : o2 === MIN ? cur - w2 : o2 === MUL ? cur * w2 : cur / w2; nx = r2(nx); if (!(nx >= 0) || nx > 2000 || !isMult(nx, grid) || (story && !Number.isInteger(nx))) ok = false; vals.push(nx); }
+    if (vals[nOps] === start) ok = false;
+    tries++;
+  } while (!ok && tries < 300);
+  if (!ok) return null;
+  var out = vals[nOps], inv = { '+': MIN, '\u2212': '+', '\u00D7': '\u00F7', '\u00F7': MUL };
+  var back = []; for (var j = nOps - 1; j >= 0; j--){ back.push(fmtN(vals[j + 1]) + ' ' + inv[ops[j][0]] + ' ' + fmtN(ops[j][1]) + ' = ' + fmtN(vals[j])); }
+  var steps = back.join(' \u2192 '), join = function(a){ return a.length === 1 ? a[0] : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; };
+  var t, unit = '';
+  if (kind === 'think' || kind === 'think2'){
+    var ph = ops.map(function(o){ return o[0] === '+' ? 'add ' + fmtN(o[1]) : o[0] === MIN ? 'subtract ' + fmtN(o[1]) : o[0] === MUL ? 'multiply it by ' + fmtN(o[1]) : 'divide it by ' + fmtN(o[1]); });
+    t = kind === 'think' ? 'I am thinking of a number. I ' + join(ph) + '. My answer is ' + fmtN(out) + '. What number was I thinking of?' : 'If I think of a number, ' + join(ph) + ', I get ' + fmtN(out) + '. What was my starting number?';
+  } else if (kind === 'machine'){
+    var ph2 = ops.map(function(o){ return o[0] === '+' ? 'adds ' + fmtN(o[1]) : o[0] === MIN ? 'subtracts ' + fmtN(o[1]) : o[0] === MUL ? 'multiplies by ' + fmtN(o[1]) : 'divides by ' + fmtN(o[1]); });
+    t = 'A number machine ' + (ph2.length === 2 ? ph2[0] + ' and then ' + ph2[1] : ph2.slice(0, -1).join(', then ') + ' and then ' + ph2[ph2.length - 1]) + '. If the output is ' + fmtN(out) + ', what was the input?';
+  } else {
+    var P = person(R), item = R.pick(['sweets', 'stickers', 'marbles', 'cards', 'stamps', 'coins']); unit = item;
+    var ph3 = ops.map(function(o){ return o[0] === '\u00F7' ? 'gave half to ' + P[2] + ' friend' : o[0] === '+' ? 'bought ' + o[1] + ' more' : o[0] === MIN ? 'gave ' + o[1] + ' to ' + P[2] + ' brother' : 'doubled the number ' + P[1] + ' had'; });
+    t = P[0] + ' started with some ' + item + '. ' + cap(P[1]) + ' ' + join(ph3) + ', ending up with ' + out + ' ' + item + '. How many ' + item + ' did ' + P[0] + ' start with?';
+  }
+  return { t: t, a: start, unit: unit, work: true, sp: 22, e: 'Work backwards: ' + steps, m: { k: 'chain', start: start, ops: ops, out: out } };
+}
+reg('maths', 'inverse', { title: 'Think of a number', instr: '', topic: 'inverse', fmt: 'wi', lv: [1, 2, 3], w: 5, gen: function(R, L){ return inverseGen(R, L, 'a'); } });
+reg('maths', 'inverse2', { title: 'Number machines and stories', instr: '', topic: 'inverse', fmt: 'wi', lv: [1, 2, 3], w: 5, gen: function(R, L){ return inverseGen(R, L, 'b'); } });
+
+['nseries', 'numrel', 'pairs'].forEach(function(id){ if (REG.vr[id]) REG.vr[id].pref = 'wi'; });
 
 /* ===== ENGLISH generators ===== */
 function idf(x){ return x; }
@@ -2451,8 +2925,49 @@ function passageBank(L){
   });
   return (_pbank[L] = out);
 }
+function pickTopics(R, byTopic, nT){
+  var ids = TOPICS.map(function(t){ return t[0]; }).filter(function(t){ return byTopic[t] && byTopic[t].length; }), chosen = [];
+  nT = Math.min(nT, ids.length);
+  while (chosen.length < nT){
+    var pool = ids.filter(function(t){ return chosen.indexOf(t) < 0; }), tot = pool.reduce(function(s, t){ return s + TOPIC_W[t]; }, 0), x = R.next() * tot, i = 0;
+    for (; i < pool.length; i++){ x -= TOPIC_W[pool[i]]; if (x <= 0) break; }
+    chosen.push(pool[Math.min(i, pool.length - 1)]);
+  }
+  return chosen.sort(function(a, b){ return TOPIC_ORDER[a] - TOPIC_ORDER[b]; });
+}
+/* maths: spread the questions over topic sections, one question per different type where possible */
+function buildMathsBlocks(R, L, n, seen, U){
+  var defs = typesFor('maths', L), byTopic = {}, made = [];
+  defs.forEach(function(d){ var t = d.topic || 'data'; (byTopic[t] = byTopic[t] || []).push(d); });
+  var chosen = pickTopics(R, byTopic, Math.max(1, Math.round(n / 4))), quotas = splitCounts(n, chosen.map(function(){ return 1; }));
+  chosen.forEach(function(tid, ti){
+    var order = weightedOrder(R.fork('t' + tid), byTopic[tid]), got = 0, idx = 0, tries = 0, maxT = quotas[ti] * order.length + 10;
+    while (got < quotas[ti] && tries++ < maxT){
+      var def = order[idx++ % order.length], b = genBlock(R.fork('m' + tid + tries), def, L, 1, def.fmt === 'mc' ? 'mc' : 'wi', seen, U);
+      if (b.qs.length){ made.push(b); got++; }
+    }
+  });
+  return made;
+}
+/* every question belongs to a numbered section: maths by topic, other subjects by question type */
+function regroup(subj, made){
+  var groups = [], map = {};
+  made.forEach(function(b){
+    b.qs.forEach(function(q){
+      var def = REG[subj][q.type] || b.def, key = subj === 'maths' ? (def.topic || 'data') : q.type;
+      var g = map[key]; if (!g){ g = map[key] = { key: key, title: subj === 'maths' ? TOPIC_TITLE[key] : (def.title || b.def.title), instr: subj === 'maths' ? '' : (def.instr || b.def.instr), qs: [] }; groups.push(g); }
+      g.qs.push(q);
+    });
+  });
+  if (subj === 'maths') groups.sort(function(a, b){ return TOPIC_ORDER[a.key] - TOPIC_ORDER[b.key]; });
+  return groups.map(function(g){
+    var nm = {}, notes = []; g.qs.forEach(function(q){ if (q.note && !nm[q.note]){ nm[q.note] = 1; notes.push(q.note); } });
+    var mc = g.qs.filter(function(q){ return q.fmt === 'mc'; }).length;
+    return { title: g.title, instr: g.instr, note: notes.join(' '), topic: g.key, fmt: mc === g.qs.length ? 'mc' : mc === 0 ? 'wi' : 'mixed', qs: g.qs };
+  });
+}
 function buildSubject(R, subj, L, n, seen, U){
-  var blocks = [], defs = typesFor(subj, L), remaining = n;
+  var blocks = [], defs = typesFor(subj, L), remaining = n, made = [], i;
   if (subj === 'eng' && n >= 8){
     var passages = n >= 40 ? 2 : 1, per = Math.max(3, Math.min(5, Math.round(n * 0.35 / passages))), usedP = {};
     for (var pi = 0; pi < passages; pi++){
@@ -2475,16 +2990,18 @@ function buildSubject(R, subj, L, n, seen, U){
       blocks.push({ title: cdef.title, instr: cdef.instr, fmt: 'mixed', passage: g.passage, qs: cq, comp: true }); remaining -= cq.length;
     }
   }
-  var nb = Math.max(1, Math.min(remaining, Math.round(remaining / 4))), sizes = [], i;
-  for (i = 0; i < nb; i++) sizes.push(Math.floor(remaining / nb) + (i < remaining % nb ? 1 : 0));
-  var order = []; while (order.length < nb) order = order.concat(weightedOrder(R, defs));
-  var made = [];
-  for (i = 0; i < nb && remaining > 0; i++){
-    var def = order[i], fp = (subj === 'maths' || def.fmt === 'both') ? (R.chance(0.5) ? 'mc' : 'wi') : null;
-    var b = genBlock(R.fork('blk' + i), def, L, sizes[i], fp, seen, U); if (b.qs.length) made.push(b);
+  if (subj === 'maths') made = buildMathsBlocks(R, L, remaining, seen, U);
+  else {
+    var nb = Math.max(1, Math.min(remaining, Math.round(remaining / 4))), sizes = [];
+    for (i = 0; i < nb; i++) sizes.push(Math.floor(remaining / nb) + (i < remaining % nb ? 1 : 0));
+    var order = []; while (order.length < nb) order = order.concat(weightedOrder(R, defs));
+    for (i = 0; i < nb && remaining > 0; i++){
+      var def = order[i], fp = def.pref || (def.fmt === 'both' ? (R.chance(0.5) ? 'mc' : 'wi') : null);
+      var b = genBlock(R.fork('blk' + i), def, L, sizes[i], fp, seen, U); if (b.qs.length) made.push(b);
+    }
   }
   var have = made.reduce(function(s, b){ return s + b.qs.length; }, 0), guard = 0;
-  while (have < remaining && guard++ < 30){ var d2 = R.pick(defs), b2 = genBlock(R.fork('fill' + guard), d2, L, 1, R.chance(0.5) ? 'mc' : 'wi', seen, U); if (b2.qs.length){ made.push(b2); have += b2.qs.length; } }
+  while (have < remaining && guard++ < 30){ var d2 = R.pick(defs), b2 = genBlock(R.fork('fill' + guard), d2, L, 1, subj === 'maths' ? (d2.fmt === 'mc' ? 'mc' : 'wi') : (d2.pref || (R.chance(0.5) ? 'mc' : 'wi')), seen, U); if (b2.qs.length){ made.push(b2); have += b2.qs.length; } }
   if (U && !U.allowUsed && have < remaining){
     // bank exhausted for this subject/level: fill the gap with the least-recently-used questions seen while searching
     var cands = Object.keys(U.pool).map(function(k){ return U.pool[k]; }).filter(function(q){ return !seen[qKey(q)]; });
@@ -2494,8 +3011,7 @@ function buildSubject(R, subj, L, n, seen, U){
     if (lru.length) made.push({ def: { id: 'lru', title: 'More practice', instr: 'Answer these questions.' }, fmt: 'mixed', qs: lru, lru: true });
     U.short[subj] = (U.short[subj] || 0) + Math.max(0, remaining - have);
   }
-  made.forEach(function(b){ blocks.push({ title: b.def.title, instr: b.def.instr, fmt: b.fmt, qs: b.qs }); });
-  return blocks;
+  return blocks.concat(regroup(subj, made));
 }
 function splitCounts(n, weights){
   var tot = weights.reduce(function(a, b){ return a + b; }, 0), raw = weights.map(function(w){ return n * w / tot; }), out = raw.map(Math.floor), left = n - out.reduce(function(a, b){ return a + b; }, 0);
@@ -2531,11 +3047,11 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Engine;
 (function(){
   var $ = function(id){ return document.getElementById(id); };
   var state = { subject: 'maths', level: 2, count: 20 }, paper = null;
-  var PER_Q = { maths: 1.5, eng: 1.2, vr: 0.8, nvr: 0.9 }, LVF = { 1: 0.85, 2: 1, 3: 1.15 };
+  var PER_Q = { maths: 1.4, eng: 1.2, vr: 0.8, nvr: 0.9 }, LVF = { 1: 0.85, 2: 1, 3: 1.15 };
   function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function rt(s){ return esc(s).replace(/\{(\d+)\/(\d+)\}/g, '<span class="fr"><span class="n">$1</span><span class="d">$2</span></span>').replace(/\[\]/g, '<span class="box"></span>'); }
   function plain(s){ return String(s).replace(/\{(\d+)\/(\d+)\}/g, '$1/$2').replace(/\[\]/g, '___'); }
-  function load(){ try { var s = JSON.parse(localStorage.getItem('11plus.v1') || 'null'); if (s){ state.subject = s.subject || state.subject; state.level = +s.level || state.level; state.count = +s.count || state.count; $('fName').value = s.name || ''; $('fTime').value = s.time || '0'; $('fWork').checked = s.work !== false; } } catch (e){} }
+  function load(){ try { var s = JSON.parse(localStorage.getItem('11plus.v1') || 'null'); if (s){ state.subject = s.subject || state.subject; state.level = +s.level || state.level; state.count = +s.count || state.count; $('fName').value = s.name || ''; $('fTime').value = s.time || 'auto'; $('fWork').checked = s.work !== false; } } catch (e){} }
   function save(){ try { localStorage.setItem('11plus.v1', JSON.stringify({ subject: state.subject, level: state.level, count: state.count, name: $('fName').value, time: $('fTime').value, work: $('fWork').checked })); } catch (e){} }
   function syncControls(){
     [].forEach.call(document.querySelectorAll('#subjectCards .card'), function(b){ b.setAttribute('aria-checked', String(b.getAttribute('data-v') === state.subject)); });
@@ -2546,59 +3062,84 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Engine;
   function dateText(v){ if (!v) return ''; var p = v.split('-'); return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : v; }
   function suggestMinutes(p){ var t = 0; p.questions.forEach(function(q){ t += (PER_Q[q.subject] || 1) * LVF[p.level]; }); return Math.max(5, Math.round(t / 5) * 5); }
   function timeMinutes(p){ var v = $('fTime').value; if (v === 'auto') return suggestMinutes(p); return +v || 0; }
-  var HOW = { mc: 'Choose the best answer. Write its letter (A\u2013E) in the answer box.', wi: 'Write your answer on the line.', mixed: 'Some questions have letters A\u2013D to choose from; for the others, write your answer on the line.' };
+  var HOW = { mc: 'Choose the best answer. Write its letter in the answer box.', wi: 'Write your answer on the line.', mixed: 'Some questions have lettered answers to choose from: write the letter in the box. For the others, write your answer on the line.' };
   function optsHTML(q){
     if (!q.opts) return '';
     if (q.opts[0].svg) return '<div class="svgopts">' + q.opts.map(function(o, i){ return '<div class="so"><span>' + LET[i] + '</span>' + o.svg + '</div>'; }).join('') + '</div>';
     var avg = q.opts.reduce(function(s, o){ return s + o.t.length; }, 0) / q.opts.length;
     return '<ul class="opts' + (q.stack || avg > 24 ? ' stack' : '') + '">' + q.opts.map(function(o, i){ return '<li><span class="ol">' + LET[i] + '</span>' + rt(o.t) + '</li>'; }).join('') + '</ul>';
   }
+  var LVN = { 1: 'Easy', 2: 'Medium', 3: 'Hard' }, UNITRE = /^(\u00B0C|%|cm\u00B2|cm\u00B3|m\u00B2|cm|mm|km\/h|km|kg|g|ml|litres|degrees|minutes|hours|p)$/;
+  function splitAns(q){ // what goes before / after the blank on a write-in answer line
+    var t = String(q.ansText == null ? '' : q.ansText), pre = q.pre || '', suf = q.unit || '';
+    if (!pre && t.charAt(0) === '\u00A3') pre = '\u00A3';
+    if (!suf){ var m = /^\u00A3?[\u2212\-+]?[\d.,]+\s*(\S+)$/.exec(t); if (m && UNITRE.test(m[1])) suf = m[1]; }
+    return [pre, suf];
+  }
+  function blank(cls){ return '<span class="bl' + (cls ? ' ' + cls : '') + '"></span>'; }
+  function ansCls(q){ return (q.subject !== 'maths' || q.wide || String(q.ansText).length > 16) ? 'long' : ''; }
   function ansLine(q){
-    if (q.fmt === 'mc') return '<div class="al"><span class="lab">Answer:</span><span class="abox"></span></div>';
-    var n = q.lines || 1, h = '<div class="' + (n > 1 ? 'lines' : '') + '">';
-    for (var i = 0; i < n; i++) h += '<div class="al' + (q.wide ? ' wide' : '') + '">' + (i === 0 ? '<span class="lab">Answer:</span>' : '') + '<span class="wl"></span>' + (i === n - 1 && q.unit ? '<span class="unit">' + esc(q.unit) + '</span>' : '') + '</div>';
-    return h + '</div>';
+    if (q.fmt === 'mc') return '<div class="ans"><b>Answer:</b> <span class="abox"></span></div>';
+    if (q.fields){
+      var one = function(f){ return esc(f.l || '') + blank(f.w === 'l' ? 'long' : '') + (f.u ? ' ' + esc(f.u) : ''); };
+      if (q.stack) return '<div class="ansblock">' + q.fields.map(function(f){ return '<div class="ans">' + one(f) + '</div>'; }).join('') + '</div>';
+      return '<div class="ans"><b>Answer:</b> ' + q.fields.map(function(f, i){ return (i ? (f.s !== undefined ? esc(f.s) : ', ') : '') + one(f); }).join('') + '</div>';
+    }
+    var n = q.lines || 1, sp = splitAns(q);
+    if (n > 1){ var h = '<div class="ansblock">'; for (var i = 0; i < n; i++) h += '<div class="ans">' + (i === 0 ? '<b>Answer:</b> ' : '') + blank('long full') + '</div>'; return h + '</div>'; }
+    return '<div class="ans"><b>Answer:</b> ' + esc(sp[0]) + blank(ansCls(q)) + (sp[1] ? ' ' + esc(sp[1]) : '') + '</div>';
   }
   function keyAnswer(q){ if (q.fmt === 'mc') return q.opts[q.ans].svg ? LET[q.ans] : LET[q.ans] + ' \u2013 ' + plain(q.opts[q.ans].t); return plain(q.ansText) + (q.unit && String(q.ansText).indexOf(q.unit) < 0 ? ' ' + q.unit : ''); }
+  function whyText(q){ return plain(q.explain || '').replace(/\s*\.\s*$/, ''); }
   function qHTML(q, workOn){
-    var h = '<div class="q" id="q' + q.n + '"><div class="qn">' + q.n + '</div><div class="qb">';
-    h += '<div class="qt">' + rt(q.text) + '</div>';
+    var h = '<div class="q" id="q' + q.n + '">', sp = splitAns(q);
+    h += '<p class="qt"><b class="qn">Q' + q.n + '.</b> ' + rt(q.text);
+    if (q.inline && q.fmt !== 'mc') h += ' ' + esc(sp[0]) + blank(ansCls(q)) + (sp[1] ? ' ' + esc(sp[1]) : '') + (q.hint ? ' <span class="hint">(' + esc(q.hint) + ')</span>' : '');
+    h += '</p>';
     if (q.svg) h += '<div class="qs">' + q.svg + '</div>';
-    h += optsHTML(q) + ansLine(q);
-    if (workOn && q.work && q.subject === 'maths') h += '<div class="work' + (q.type === 'arith' || q.type === 'frac' ? '' : ' big') + '">Working:</div>';
-    h += '<div class="inline-ans"><b>Answer: ' + esc(keyAnswer(q)) + '</b>' + (q.explain ? ' &mdash; ' + esc(q.explain) : '') + '</div>';
-    return h + '</div></div>';
+    h += optsHTML(q);
+    if (q.space) h += '<div class="wk big"><span class="wl">' + esc(q.space) + '</span><div class="spc" style="height:' + (q.sp || 38) + 'mm"></div></div>';
+    else if (workOn && q.work && !q.inline && q.subject === 'maths') h += '<div class="wk"><span class="wl">Working out:</span><div class="spc" style="height:' + (q.sp || (q.type === 'arith' || q.type === 'frac' ? 14 : 19)) + 'mm"></div></div>';
+    if (!q.inline || q.fmt === 'mc') h += ansLine(q);
+    h += '<div class="inline-ans"><b>Answer: ' + esc(keyAnswer(q)) + '</b>' + (q.explain ? ' &mdash; ' + esc(plain(q.explain)) : '') + '</div>';
+    return h + '</div>';
   }
+  function sectionList(p){
+    var out = [], k = 0;
+    p.sections.forEach(function(sec){ sec.blocks.forEach(function(b){ if (!b.qs || !b.qs.length) return; k++; out.push({ k: k, sec: sec, b: b, from: b.qs[0].n, to: b.qs[b.qs.length - 1].n, title: (p.subject === 'mixed' ? sec.name + ' \u2013 ' : '') + b.title }); }); });
+    return out;
+  }
+  function subjName(p){ return p.subject === 'mixed' ? 'Mixed' : Engine.SUBJECTS[p.subject]; }
   function renderPaper(p){
     var name = $('fName').value.trim(), date = dateText($('fDate').value), mins = timeMinutes(p), workOn = $('fWork').checked;
-    var h = '<article class="sheet" id="test"><header class="ph"><h1>11+ Practice Test &ndash; ' + esc(p.subject === 'mixed' ? 'Mixed Paper' : Engine.SUBJECTS[p.subject]) + '</h1>';
-    h += '<div class="meta"><span><b>Level:</b> ' + esc(p.levelName) + '</span><span><b>Questions:</b> ' + p.total + '</span><span><b>Time allowed:</b> ' + (mins ? mins + ' minutes' : 'no time limit') + '</span></div>';
-    h += '<div class="who"><div class="f">Name: <span class="ln">' + esc(name) + '</span></div><div class="f" style="max-width:55mm">Date: <span class="ln">' + esc(date) + '</span></div><div class="score">Score: ______ / ' + p.total + '</div></div>';
-    h += '<div class="code">Paper code: <b>' + esc(p.code) + '</b> &nbsp;(type this code in the app to get exactly this paper again)</div></header>';
-    p.sections.forEach(function(sec){
-      if (p.subject === 'mixed') h += '<h2 class="sechead">' + esc(sec.name) + '</h2>';
-      sec.blocks.forEach(function(b){
-        var head = '<div class="bh"><h3>' + esc(b.title) + '</h3><p>' + esc(b.instr) + '</p><p class="how">' + esc(HOW[b.fmt] || HOW.mixed) + '</p></div>';
-        if (b.passage) head += '<div class="passage"><h4>' + esc(b.passage.title) + '</h4>' + b.passage.text.map(function(t){ return '<p>' + esc(t) + '</p>'; }).join('') + '</div>';
-        h += '<section class="blk"><div class="keep">' + head + qHTML(b.qs[0], workOn) + '</div>';
-        for (var i = 1; i < b.qs.length; i++) h += qHTML(b.qs[i], workOn);
-        h += '</section>';
-      });
+    var h = '<article class="sheet" id="test"><header class="ph"><h1>11+ Practice Paper: ' + esc(subjName(p)) + ' (' + LVN[p.level] + ')</h1>';
+    h += '<p class="tt"><b>Target Time:</b> ' + (mins ? mins + ' Minutes' : 'Untimed') + ' &nbsp;|&nbsp; <b>Total Marks:</b> ' + p.total + ' Mark' + (p.total === 1 ? '' : 's') + '</p></header>';
+    h += '<h2 class="cd">Candidate Details</h2><div class="who"><div class="f">Student Name: <span class="ln">' + esc(name) + '</span></div><div class="f" style="max-width:62mm">Date: <span class="ln">' + esc(date) + '</span></div></div>';
+    h += '<p class="instr"><b>Instructions:</b> Answer all questions carefully. Show any working out in the spaces provided. Write your final answers clearly on the lines.</p>';
+    h += '<p class="code">Paper code: <b>' + esc(p.code) + '</b> (type this code into the app to get exactly this paper again)</p>';
+    var endHTML = '<div class="endnote"><b>End of paper.</b> Check your answers if you have time left. &nbsp;&nbsp; Score: ______ / ' + p.total + '</div>';
+    sectionList(p).forEach(function(s, si, arr){
+      var isLast = si === arr.length - 1, b = s.b, range = s.from === s.to ? 'Question ' + s.from : 'Questions ' + s.from + '\u2013' + s.to, mc = b.qs.filter(function(q){ return q.fmt === 'mc'; }).length, how = mc === b.qs.length ? HOW.mc : mc === 0 ? (b.qs[0].subject === 'maths' ? '' : HOW.wi) : HOW.mixed;
+      var head = '<h2 class="sh">Section ' + s.k + ': ' + esc(s.title) + ' (' + range + ')</h2>';
+      if (b.instr) head += '<p class="sn">' + esc(b.instr) + '</p>';
+      if (b.note) head += '<p class="sn note">' + esc(b.note) + '</p>';
+      if (how) head += '<p class="sn how">' + esc(how) + '</p>';
+      if (b.passage) head += '<div class="passage"><h4>' + esc(b.passage.title) + '</h4>' + b.passage.text.map(function(t){ return '<p>' + esc(t) + '</p>'; }).join('') + '</div>';
+      h += '<section class="blk"><div class="keep">' + head + qHTML(b.qs[0], workOn) + (isLast && b.qs.length === 1 ? endHTML : '') + '</div>';
+      for (var i = 1; i < b.qs.length; i++) h += (isLast && i === b.qs.length - 1) ? '<div class="keep">' + qHTML(b.qs[i], workOn) + endHTML + '</div>' : qHTML(b.qs[i], workOn);
+      h += '</section>';
     });
-    h += '<div class="endnote"><b>End of test.</b> Check your answers if you have time left.</div></article>';
+    h += '</article>';
     return h;
   }
   function renderKey(p){
-    var h = '<article class="sheet keysheet key" id="key"><header class="ph"><h1>Answer Sheet (for parents)</h1><div class="meta"><span><b>' + esc(p.subject === 'mixed' ? 'Mixed Paper' : Engine.SUBJECTS[p.subject]) + '</b></span><span><b>Level:</b> ' + esc(p.levelName) + '</span><span><b>Questions:</b> ' + p.total + '</span></div><div class="code">Paper code: <b>' + esc(p.code) + '</b>. For write-in answers, accept sensible alternatives with the same meaning.</div></header>';
-    h += '<table><thead><tr><th>No.</th><th>Answer</th><th>Explanation</th></tr></thead><tbody>';
-    p.sections.forEach(function(sec){
-      if (p.subject === 'mixed') h += '<tr class="sec"><td colspan="3">' + esc(sec.name) + '</td></tr>';
-      sec.blocks.forEach(function(b){
-        h += '<tr class="blk"><td colspan="3">' + esc(b.title) + '</td></tr>';
-        b.qs.forEach(function(q){ h += '<tr><td class="n">' + q.n + '</td><td class="a">' + esc(keyAnswer(q)) + '</td><td>' + esc(q.explain || '') + '</td></tr>'; });
-      });
+    var h = '<article class="sheet keysheet key" id="key"><header class="ph"><h1>Parent Answer Key &amp; Step-by-Step Solutions</h1><p class="tt">' + esc(subjName(p)) + ' (' + LVN[p.level] + ') &nbsp;|&nbsp; <b>Total Marks:</b> ' + p.total + ' &nbsp;|&nbsp; Paper code: <b>' + esc(p.code) + '</b></p><p class="code">1 mark per question. For write-in answers, accept sensible alternatives with the same meaning. The working in brackets is one way to reach the answer.</p></header>';
+    sectionList(p).forEach(function(s){
+      h += '<section class="ksec"><h2 class="sh">Section ' + s.k + ': ' + esc(s.title) + '</h2><ul class="kl">';
+      s.b.qs.forEach(function(q){ var w = whyText(q); h += '<li><b>Q' + q.n + ':</b> ' + esc(keyAnswer(q)) + (w ? ' <span class="why">(' + esc(w) + ')</span>' : '') + '</li>'; });
+      h += '</ul></section>';
     });
-    h += '</tbody></table><p class="tot">Total marks: ' + p.total + ' &nbsp; (1 mark per question). Score: ______ / ' + p.total + '</p></article>';
+    h += '<p class="tot">Total marks: ' + p.total + '. Score: ______ / ' + p.total + '</p></article>';
     return h;
   }
   function show(p){
@@ -2653,12 +3194,13 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Engine;
   function printMode(mode){
     if (!paper) return;
     var el = $('pgstyle') || (function(){ var s = document.createElement('style'); s.id = 'pgstyle'; document.head.appendChild(s); return s; })();
-    var label = (mode === 'key' ? 'Answer sheet' : '11+ practice test') + ' \u2013 ' + paper.code;
+    var label = (mode === 'key' ? 'Parent answer key' : '11+ practice paper') + ' \u2013 ' + paper.code;
     el.textContent = '@page{size:A4;margin:13mm 13mm 16mm;@bottom-left{content:"' + label + '";font:8pt Arial,sans-serif;color:#333}@bottom-right{content:"Page " counter(page) " of " counter(pages);font:8pt Arial,sans-serif;color:#333}}';
-    document.body.classList.remove('print-test', 'print-key'); document.body.classList.add(mode === 'key' ? 'print-key' : 'print-test');
+    document.body.classList.remove('print-test', 'print-key', 'with-key'); document.body.classList.add(mode === 'key' ? 'print-key' : 'print-test');
+    if (mode !== 'key' && window.__store && window.__store.printKey()) document.body.classList.add('with-key');
     clearTimeout(resetT); window.print();
   }
-  function resetPrint(){ document.body.classList.remove('print-test', 'print-key'); }
+  function resetPrint(){ document.body.classList.remove('print-test', 'print-key', 'with-key'); }
   window.addEventListener('afterprint', resetPrint);
   document.addEventListener('DOMContentLoaded', function(){});
   bindGroup('#subjectCards .card', 'subject', false); bindGroup('#levelSeg button', 'level', true); bindGroup('#countSeg button', 'count', true);
@@ -2691,6 +3233,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Engine;
   var papers = lsGet(KEYS.papers, []); if (!Array.isArray(papers)) papers = [];
   var settings = lsGet(KEYS.settings, {}); if (!settings || typeof settings !== 'object') settings = {};
   if (typeof settings.includeUsed !== 'boolean') settings.includeUsed = false;
+  if (typeof settings.printKey !== 'boolean') settings.printKey = true;
   function saveHist(){ return lsSet(KEYS.hist, history); }
   function savePapers(){ return lsSet(KEYS.papers, papers); }
   function saveSettings(){ return lsSet(KEYS.settings, settings); }
@@ -2828,6 +3371,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Engine;
     obj.papers.forEach(function(e){ if (!ids[e.id]){ papers.push(clone(e)); ids[e.id] = 1; addedP++; } });
     papers.sort(function(a, b){ return (b.savedAt || 0) - (a.savedAt || 0); });
     if (obj.settings && typeof obj.settings.includeUsed === 'boolean' && mode === 'replace') settings.includeUsed = obj.settings.includeUsed;
+    if (obj.settings && typeof obj.settings.printKey === 'boolean' && mode === 'replace') settings.printKey = obj.settings.printKey;
     saveHist(); savePapers(); saveSettings();
     pendingImport = null; $('importBox').hidden = true; $('fileImport').value = '';
     syncSettingsUI(); renderUsed(); renderPapers();
@@ -2842,12 +3386,13 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Engine;
     var open = !$('papersPanel').hidden ? $('papersPanel') : (!$('parentsPanel').hidden ? $('parentsPanel') : null);
     if (open) open.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
-  function syncSettingsUI(){ $('chkIncludeUsed').checked = !!settings.includeUsed; }
+  function syncSettingsUI(){ $('chkIncludeUsed').checked = !!settings.includeUsed; $('chkPrintKey').checked = !!settings.printKey; $('chkPrintKeyBar').checked = !!settings.printKey; }
   $('tabPapers').addEventListener('click', function(){ togglePanel('papersPanel'); });
   $('tabParents').addEventListener('click', function(){ togglePanel('parentsPanel'); });
   function openPanel(id){ if ($(id).hidden) togglePanel(id); }
   [].forEach.call(document.querySelectorAll('.pclose'), function(b){ b.addEventListener('click', function(){ $(b.getAttribute('data-close')).hidden = true; $('tabPapers').classList.remove('prim'); $('tabParents').classList.remove('prim'); }); });
   $('chkIncludeUsed').addEventListener('change', function(){ settings.includeUsed = this.checked; saveSettings(); });
+  ['chkPrintKey', 'chkPrintKeyBar'].forEach(function(id){ $(id).addEventListener('change', function(){ settings.printKey = this.checked; saveSettings(); syncSettingsUI(); }); });
   $('btnResetHist').addEventListener('click', function(){
     if (!confirm('Reset the question history? All questions will count as new again. Your saved papers are not deleted.')) return;
     history = {}; saveHist(); renderUsed(); msg('histMsg', 'Question history reset.');
@@ -2861,6 +3406,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Engine;
   window.__store = {
     history: function(){ return history; },
     includeUsed: function(){ return !!settings.includeUsed; },
+    printKey: function(){ return !!settings.printKey; },
     recordPaper: recordPaper,
     savePaper: savePaper,
     renderUsed: renderUsed, openPanel: openPanel,
